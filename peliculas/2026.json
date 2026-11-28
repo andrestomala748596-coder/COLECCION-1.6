@@ -45,9 +45,9 @@
     ],
     "METODO": "AUTOMATICO",
     "URLS_DIRECTAS": [
-      "https://s12.vimeos.net/hls2/03/00010/ccx4x6hr8abz_,n,h,.urlset/master.m3u8?t=YcAJkdf02egX05253c5y-p4fLEB4MUkYZOFPUR27wRg&s=1795849904&e=43200&v=465056309&i=0.0&sp=0&fr=ccx4x6hr8abz&r=e"
+      "https://s12.vimeos.net/hls2/03/00010/ccx4x6hr8abz_,n,h,.urlset/master.m3u8?t=UGw3jtT_87l67OztXe1HoSaTUWESrMO4Q4eSEddCUPU&s=1795895940&e=43200&v=466669521&i=0.0&sp=0&fr=ccx4x6hr8abz&r=e"
     ],
-    "URL_DIRECTA": "https://s12.vimeos.net/hls2/03/00010/ccx4x6hr8abz_,n,h,.urlset/master.m3u8?t=YcAJkdf02egX05253c5y-p4fLEB4MUkYZOFPUR27wRg&s=1795849904&e=43200&v=465056309&i=0.0&sp=0&fr=ccx4x6hr8abz&r=e"
+    "URL_DIRECTA": "https://s12.vimeos.net/hls2/03/00010/ccx4x6hr8abz_,n,h,.urlset/master.m3u8?t=UGw3jtT_87l67OztXe1HoSaTUWESrMO4Q4eSEddCUPU&s=1795895940&e=43200&v=466669521&i=0.0&sp=0&fr=ccx4x6hr8abz&r=e"
   },
   {
     "CATEGORIA": "2026",
@@ -94,10 +94,8 @@
       "https://vimeos.net/embed-rxibp0g06k4r.html"
     ],
     "METODO": "AUTOMATICO",
-    "URLS_DIRECTAS": [
-      "https://s12.vimeos.net/hls2/02/00012/7wcprvd9l080_,n,h,.urlset/master.m3u8?t=HAQbxauh5IrvAPRDf0B8DinoMpMWyjIHjwXMKSg_Scs&s=1795849905&e=43200&v=465056342&i=0.0&sp=0&fr=7wcprvd9l080&r=e"
-    ],
-    "URL_DIRECTA": "https://s12.vimeos.net/hls2/02/00012/7wcprvd9l080_,n,h,.urlset/master.m3u8?t=HAQbxauh5IrvAPRDf0B8DinoMpMWyjIHjwXMKSg_Scs&s=1795849905&e=43200&v=465056342&i=0.0&sp=0&fr=7wcprvd9l080&r=e"
+    "URLS_DIRECTAS": [],
+    "URL_DIRECTA": ""
   },
   {
     "CATEGORIA": "2026",
@@ -120,8 +118,10 @@
       "https://vimeos.net/embed-gbjdqxg2thzt.html"
     ],
     "METODO": "AUTOMATICO",
-    "URLS_DIRECTAS": [],
-    "URL_DIRECTA": ""
+    "URLS_DIRECTAS": [
+      "https://s8.vimeos.net/hls2/03/00007/gbjdqxg2thzt_,n,h,.urlset/master.m3u8?t=hkIzb5K2FZy_y8zlE43-HOWmcWjFhWR1bKL92irCqK4&s=1795895943&e=43200&v=466669622&i=0.0&sp=0&fr=gbjdqxg2thzt&r=e"
+    ],
+    "URL_DIRECTA": "https://s8.vimeos.net/hls2/03/00007/gbjdqxg2thzt_,n,h,.urlset/master.m3u8?t=hkIzb5K2FZy_y8zlE43-HOWmcWjFhWR1bKL92irCqK4&s=1795895943&e=43200&v=466669622&i=0.0&sp=0&fr=gbjdqxg2thzt&r=e"
   },
   {
     "CATEGORIA": "2026",
@@ -145,8 +145,8 @@
     ],
     "METODO": "AUTOMATICO",
     "URLS_DIRECTAS": [
-      "https://s11.vimeos.net/hls2/03/00006/keryjncteims_,n,h,.urlset/master.m3u8?t=29Z83JjUJYm3qqTzA9uCYlnL7CPE1u29OaYKL8-etZA&s=1795849907&e=43200&v=465056392&i=0.0&sp=0&fr=keryjncteims&r=e"
+      "https://s11.vimeos.net/hls2/03/00006/keryjncteims_,n,h,.urlset/master.m3u8?t=piYDI1m26r4e_R4OsY5QF5Tq-TmVhlNL2wkNSlUq__Q&s=1795895944&e=43200&v=466669655&i=0.0&sp=0&fr=keryjncteims&r=e"
     ],
-    "URL_DIRECTA": "https://s11.vimeos.net/hls2/03/00006/keryjncteims_,n,h,.urlset/master.m3u8?t=29Z83JjUJYm3qqTzA9uCYlnL7CPE1u29OaYKL8-etZA&s=1795849907&e=43200&v=465056392&i=0.0&sp=0&fr=keryjncteims&r=e"
+    "URL_DIRECTA": "https://s11.vimeos.net/hls2/03/00006/keryjncteims_,n,h,.urlset/master.m3u8?t=piYDI1m26r4e_R4OsY5QF5Tq-TmVhlNL2wkNSlUq__Q&s=1795895944&e=43200&v=466669655&i=0.0&sp=0&fr=keryjncteims&r=e"
   }
 ]
