@@ -40,8 +40,10 @@
     "URLS_OKRU": [
       "https://ok.ru/video/7446920956548"
     ],
-    "URL_DIRECTA": "",
-    "URLS_DIRECTAS": []
+    "URL_DIRECTA": "https://vd199.okcdn.ru/?expires=1796019743760&srcIp=3.41.210.70&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.42&type=3&sig=1eKC00vuIeU&ct=0&urls=185.226.55.54&clientType=0&zs=43&id=6714762726020&rjr=8",
+    "URLS_DIRECTAS": [
+      "https://vd199.okcdn.ru/?expires=1796019743760&srcIp=3.41.210.70&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.42&type=3&sig=1eKC00vuIeU&ct=0&urls=185.226.55.54&clientType=0&zs=43&id=6714762726020&rjr=8"
+    ]
   },
   {
     "CATEGORIA": "PRINCESA_SOFIA",
@@ -62,9 +64,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/7446912371332"
     ],
-    "URL_DIRECTA": "https://vd601.okcdn.ru/?expires=1795981932716&srcIp=172.203.95.24&pr=10&srcAg=CHROME&rjz=43&ms=178.237.29.64&type=1&sig=QgKueWs5JTg&ct=0&urls=176.112.172.80&clientType=0&zs=43&id=6714749880964&rjr=8",
+    "URL_DIRECTA": "https://vd601.okcdn.ru/?expires=1796019745623&srcIp=3.41.210.70&pr=10&srcAg=CHROME&rjz=43&ms=178.237.29.64&type=1&sig=lb3wyFlvyFk&ct=0&urls=176.112.172.80&clientType=0&zs=43&id=6714749880964&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd601.okcdn.ru/?expires=1795981932716&srcIp=172.203.95.24&pr=10&srcAg=CHROME&rjz=43&ms=178.237.29.64&type=1&sig=QgKueWs5JTg&ct=0&urls=176.112.172.80&clientType=0&zs=43&id=6714749880964&rjr=8"
+      "https://vd601.okcdn.ru/?expires=1796019745623&srcIp=3.41.210.70&pr=10&srcAg=CHROME&rjz=43&ms=178.237.29.64&type=1&sig=lb3wyFlvyFk&ct=0&urls=176.112.172.80&clientType=0&zs=43&id=6714749880964&rjr=8"
     ]
   }
 ]
