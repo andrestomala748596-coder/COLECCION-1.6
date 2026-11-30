@@ -44,10 +44,8 @@
       "https://vimeos.net/embed-ccx4x6hr8abz.html"
     ],
     "METODO": "AUTOMATICO",
-    "URLS_DIRECTAS": [
-      "https://s12.vimeos.net/hls2/03/00010/ccx4x6hr8abz_,n,h,.urlset/master.m3u8?t=L-b8midWFXAAiQt-MXRMac8TyQtmbE0Jdoon7hgBevE&s=1795983814&e=43200&v=469963753&i=0.0&sp=0&fr=ccx4x6hr8abz&r=e"
-    ],
-    "URL_DIRECTA": "https://s12.vimeos.net/hls2/03/00010/ccx4x6hr8abz_,n,h,.urlset/master.m3u8?t=L-b8midWFXAAiQt-MXRMac8TyQtmbE0Jdoon7hgBevE&s=1795983814&e=43200&v=469963753&i=0.0&sp=0&fr=ccx4x6hr8abz&r=e"
+    "URLS_DIRECTAS": [],
+    "URL_DIRECTA": ""
   },
   {
     "CATEGORIA": "2026",
@@ -94,8 +92,10 @@
       "https://vimeos.net/embed-rxibp0g06k4r.html"
     ],
     "METODO": "AUTOMATICO",
-    "URLS_DIRECTAS": [],
-    "URL_DIRECTA": ""
+    "URLS_DIRECTAS": [
+      "https://s12.vimeos.net/hls2/02/00012/7wcprvd9l080_,n,h,.urlset/master.m3u8?t=aujJq-yMxW_uVlKICznPtbKHrILKRb3acbrcPlNBGLk&s=1796022867&e=43200&v=471682569&i=0.0&sp=0&fr=7wcprvd9l080&r=e"
+    ],
+    "URL_DIRECTA": "https://s12.vimeos.net/hls2/02/00012/7wcprvd9l080_,n,h,.urlset/master.m3u8?t=aujJq-yMxW_uVlKICznPtbKHrILKRb3acbrcPlNBGLk&s=1796022867&e=43200&v=471682569&i=0.0&sp=0&fr=7wcprvd9l080&r=e"
   },
   {
     "CATEGORIA": "2026",
@@ -143,8 +143,8 @@
     ],
     "METODO": "AUTOMATICO",
     "URLS_DIRECTAS": [
-      "https://s11.vimeos.net/hls2/03/00006/keryjncteims_,n,h,.urlset/master.m3u8?t=kl0xTQS0O0Gzf2h1fPkBp1M12646UKxSxFDlrF0nZCc&s=1795983818&e=43200&v=469963896&i=0.0&sp=0&fr=keryjncteims&r=e"
+      "https://s11.vimeos.net/hls2/03/00006/keryjncteims_,n,h,.urlset/master.m3u8?t=_uEds6U0z_OdGMvGyb09cUVkgXNwYXl5K4-RNxzvrc0&s=1796022869&e=43200&v=471682600&i=0.0&sp=0&fr=keryjncteims&r=e"
     ],
-    "URL_DIRECTA": "https://s11.vimeos.net/hls2/03/00006/keryjncteims_,n,h,.urlset/master.m3u8?t=kl0xTQS0O0Gzf2h1fPkBp1M12646UKxSxFDlrF0nZCc&s=1795983818&e=43200&v=469963896&i=0.0&sp=0&fr=keryjncteims&r=e"
+    "URL_DIRECTA": "https://s11.vimeos.net/hls2/03/00006/keryjncteims_,n,h,.urlset/master.m3u8?t=_uEds6U0z_OdGMvGyb09cUVkgXNwYXl5K4-RNxzvrc0&s=1796022869&e=43200&v=471682600&i=0.0&sp=0&fr=keryjncteims&r=e"
   }
 ]
