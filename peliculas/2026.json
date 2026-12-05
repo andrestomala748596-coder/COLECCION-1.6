@@ -140,9 +140,7 @@
       "https://vimeos.net/embed-keryjncteims.html"
     ],
     "METODO": "AUTOMATICO",
-    "URLS_DIRECTAS": [
-      "https://s11.vimeos.net/hls2/03/00006/keryjncteims_,n,h,.urlset/master.m3u8?t=wtv0Q7gNIuhSBzmr_JEDByMGdrJfDOobwrlbNPV6TZc&s=1796417236&e=43200&v=482756885&i=0.0&sp=0&fr=keryjncteims&r=e"
-    ],
-    "URL_DIRECTA": "https://s11.vimeos.net/hls2/03/00006/keryjncteims_,n,h,.urlset/master.m3u8?t=wtv0Q7gNIuhSBzmr_JEDByMGdrJfDOobwrlbNPV6TZc&s=1796417236&e=43200&v=482756885&i=0.0&sp=0&fr=keryjncteims&r=e"
+    "URLS_DIRECTAS": [],
+    "URL_DIRECTA": ""
   }
 ]
