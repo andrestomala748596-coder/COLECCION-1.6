@@ -43,9 +43,9 @@
     "URLS": [
       "https://videa.hu/videok/film-animacio/antz-1998-latino-AYrRlgadTVZJ7rdP"
     ],
-    "URL_DIRECTA": "https://videa.hu/static/w1080p/8.3723176.2690432.1.0.1.1?md5=jHB5cIQ40jNICZ7qmB1Dpg&expires=1796722205",
+    "URL_DIRECTA": "https://videa.hu/static/w1080p/8.3723176.2690432.1.0.1.1?md5=lk5KFWR8CnlXFALblCBx_A&expires=1796780996",
     "URLS_DIRECTAS": [
-      "https://videa.hu/static/w1080p/8.3723176.2690432.1.0.1.1?md5=jHB5cIQ40jNICZ7qmB1Dpg&expires=1796722205"
+      "https://videa.hu/static/w1080p/8.3723176.2690432.1.0.1.1?md5=lk5KFWR8CnlXFALblCBx_A&expires=1796780996"
     ]
   },
   {
@@ -67,9 +67,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/15065638439662"
     ],
-    "URL_DIRECTA": "https://ok6-1.vkuser.net/?expires=1796779807202&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.128&type=7&sig=xeiKt_2lIfw&ct=0&urls=185.226.55.13%3B185.180.203.28&clientType=0&zs=43&id=16707185740526",
+    "URL_DIRECTA": "https://ok6-1.vkuser.net/?expires=1796838598066&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.128&type=7&sig=VQGVl5ki3c0&ct=0&urls=185.226.55.13%3B178.237.23.57&clientType=0&zs=43&id=16707185740526",
     "URLS_DIRECTAS": [
-      "https://ok6-1.vkuser.net/?expires=1796779807202&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.128&type=7&sig=xeiKt_2lIfw&ct=0&urls=185.226.55.13%3B185.180.203.28&clientType=0&zs=43&id=16707185740526"
+      "https://ok6-1.vkuser.net/?expires=1796838598066&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.128&type=7&sig=VQGVl5ki3c0&ct=0&urls=185.226.55.13%3B178.237.23.57&clientType=0&zs=43&id=16707185740526"
     ]
   },
   {
@@ -91,10 +91,8 @@
     "URLS_OKRU": [
       "https://ok.ru/video/12356596992750"
     ],
-    "URL_DIRECTA": "https://ok6-7.vkuser.net/?expires=1796779809232&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.134&type=7&sig=PVCkzqdjldg&ct=0&urls=178.237.23.82%3B185.180.203.121&clientType=0&zs=43&id=11814112070382",
-    "URLS_DIRECTAS": [
-      "https://ok6-7.vkuser.net/?expires=1796779809232&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.134&type=7&sig=PVCkzqdjldg&ct=0&urls=178.237.23.82%3B185.180.203.121&clientType=0&zs=43&id=11814112070382"
-    ]
+    "URL_DIRECTA": "",
+    "URLS_DIRECTAS": []
   },
   {
     "CATEGORIA": "DISNEY_PIXAR",
@@ -115,9 +113,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/10025084259054"
     ],
-    "URL_DIRECTA": "https://ok6-4.vkuser.net/?expires=1796779811290&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.131&type=7&sig=VWdlNrRlcAA&ct=0&urls=185.226.55.21%3B185.180.203.32&clientType=0&zs=43&id=8816181316334",
+    "URL_DIRECTA": "https://ok6-4.vkuser.net/?expires=1796838606643&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.131&type=7&sig=5baKPadqzBM&ct=0&urls=185.180.203.32%3B185.226.55.21&clientType=0&zs=43&id=8816181316334",
     "URLS_DIRECTAS": [
-      "https://ok6-4.vkuser.net/?expires=1796779811290&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.131&type=7&sig=VWdlNrRlcAA&ct=0&urls=185.226.55.21%3B185.180.203.32&clientType=0&zs=43&id=8816181316334"
+      "https://ok6-4.vkuser.net/?expires=1796838606643&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.131&type=7&sig=5baKPadqzBM&ct=0&urls=185.180.203.32%3B185.226.55.21&clientType=0&zs=43&id=8816181316334"
     ]
   },
   {
@@ -139,9 +137,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/14070562818798"
     ],
-    "URL_DIRECTA": "https://ok6-13.vkuser.net/?expires=1796779813313&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.140&type=7&sig=Ae9HoPQY3Fo&ct=0&urls=95.163.35.112%3B178.237.29.2&clientType=0&zs=43&id=14924426513134",
+    "URL_DIRECTA": "https://vd540.okcdn.ru/?expires=1796838609183&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.50&type=7&sig=QS3YECWCDgk&ct=0&urls=95.163.35.112&clientType=0&zs=43&id=14924426513134&rjr=8",
     "URLS_DIRECTAS": [
-      "https://ok6-13.vkuser.net/?expires=1796779813313&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.140&type=7&sig=Ae9HoPQY3Fo&ct=0&urls=95.163.35.112%3B178.237.29.2&clientType=0&zs=43&id=14924426513134"
+      "https://vd540.okcdn.ru/?expires=1796838609183&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.50&type=7&sig=QS3YECWCDgk&ct=0&urls=95.163.35.112&clientType=0&zs=43&id=14924426513134&rjr=8"
     ]
   },
   {
@@ -163,9 +161,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/9499578862203"
     ],
-    "URL_DIRECTA": "https://ok6-6.vkuser.net/?expires=1796779815124&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.133&type=3&sig=p0eIJt4lCto&ct=0&urls=95.163.35.118%3B176.112.172.102&clientType=0&zs=43&id=8524312349307",
+    "URL_DIRECTA": "https://ok6-6.vkuser.net/?expires=1796838611582&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.133&type=3&sig=zFzAUKE0ntc&ct=0&urls=95.163.35.118%3B185.226.55.27&clientType=0&zs=43&id=8524312349307",
     "URLS_DIRECTAS": [
-      "https://ok6-6.vkuser.net/?expires=1796779815124&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.133&type=3&sig=p0eIJt4lCto&ct=0&urls=95.163.35.118%3B176.112.172.102&clientType=0&zs=43&id=8524312349307"
+      "https://ok6-6.vkuser.net/?expires=1796838611582&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.133&type=3&sig=zFzAUKE0ntc&ct=0&urls=95.163.35.118%3B185.226.55.27&clientType=0&zs=43&id=8524312349307"
     ]
   },
   {
@@ -187,9 +185,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/9499579255419"
     ],
-    "URL_DIRECTA": "https://vd657.okcdn.ru/?expires=1796779817238&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.8&type=3&sig=Tb4fWT_Xv4o&ct=0&urls=95.163.35.10&clientType=0&zs=43&id=8524315101819&rjr=8",
+    "URL_DIRECTA": "https://vd657.okcdn.ru/?expires=1796838613755&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.8&type=3&sig=bK0tz8yRCK8&ct=0&urls=95.163.35.10&clientType=0&zs=43&id=8524315101819&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd657.okcdn.ru/?expires=1796779817238&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.8&type=3&sig=Tb4fWT_Xv4o&ct=0&urls=95.163.35.10&clientType=0&zs=43&id=8524315101819&rjr=8"
+      "https://vd657.okcdn.ru/?expires=1796838613755&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.8&type=3&sig=bK0tz8yRCK8&ct=0&urls=95.163.35.10&clientType=0&zs=43&id=8524315101819&rjr=8"
     ]
   },
   {
@@ -211,9 +209,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/9494704491131"
     ],
-    "URL_DIRECTA": "https://ok6-12.vkuser.net/?expires=1796779819580&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.139&type=3&sig=d6j35jTyKY4&ct=0&urls=178.237.23.42%3B176.112.172.12&clientType=0&zs=43&id=8516719807099",
+    "URL_DIRECTA": "https://vd696.okcdn.ru/?expires=1796838617890&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.12&type=3&sig=SBuvaorxzm4&ct=0&urls=178.237.23.42&clientType=0&zs=43&id=8516719807099&rjr=8",
     "URLS_DIRECTAS": [
-      "https://ok6-12.vkuser.net/?expires=1796779819580&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.139&type=3&sig=d6j35jTyKY4&ct=0&urls=178.237.23.42%3B176.112.172.12&clientType=0&zs=43&id=8516719807099"
+      "https://vd696.okcdn.ru/?expires=1796838617890&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.12&type=3&sig=SBuvaorxzm4&ct=0&urls=178.237.23.42&clientType=0&zs=43&id=8516719807099&rjr=8"
     ]
   },
   {
@@ -235,9 +233,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/9489019439739"
     ],
-    "URL_DIRECTA": "https://vd653.okcdn.ru/?expires=1796779821595&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.4&type=3&sig=wvR9FpReyp0&ct=0&urls=185.180.203.27&clientType=0&zs=43&id=8508940880507&rjr=8",
+    "URL_DIRECTA": "https://vd653.okcdn.ru/?expires=1796838622994&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.4&type=3&sig=Tqd_abL7U3o&ct=0&urls=185.180.203.27&clientType=0&zs=43&id=8508940880507&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd653.okcdn.ru/?expires=1796779821595&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.4&type=3&sig=wvR9FpReyp0&ct=0&urls=185.180.203.27&clientType=0&zs=43&id=8508940880507&rjr=8"
+      "https://vd653.okcdn.ru/?expires=1796838622994&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.4&type=3&sig=Tqd_abL7U3o&ct=0&urls=185.180.203.27&clientType=0&zs=43&id=8508940880507&rjr=8"
     ]
   },
   {
@@ -259,9 +257,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/8854633712251"
     ],
-    "URL_DIRECTA": "https://ok6-6.vkuser.net/?expires=1796779823639&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.133&type=3&sig=Rbt1ebTXtj0&ct=0&urls=185.180.203.95%3B176.112.172.82&clientType=0&zs=43&id=7558622677627",
+    "URL_DIRECTA": "https://ok6-6.vkuser.net/?expires=1796838625183&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.133&type=3&sig=Jj1dJnK4lIQ&ct=0&urls=185.180.203.95%3B176.112.172.82&clientType=0&zs=43&id=7558622677627",
     "URLS_DIRECTAS": [
-      "https://ok6-6.vkuser.net/?expires=1796779823639&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.133&type=3&sig=Rbt1ebTXtj0&ct=0&urls=185.180.203.95%3B176.112.172.82&clientType=0&zs=43&id=7558622677627"
+      "https://ok6-6.vkuser.net/?expires=1796838625183&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.133&type=3&sig=Jj1dJnK4lIQ&ct=0&urls=185.180.203.95%3B176.112.172.82&clientType=0&zs=43&id=7558622677627"
     ]
   },
   {
@@ -283,9 +281,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/8810199779963"
     ],
-    "URL_DIRECTA": "https://ok6-11.vkuser.net/?expires=1796779825328&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.138&type=3&sig=x_eh1rXZyK0&ct=0&urls=95.163.35.115%3B176.112.172.34&clientType=0&zs=43&id=7502049643131",
+    "URL_DIRECTA": "https://ok6-11.vkuser.net/?expires=1796838627779&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.138&type=3&sig=cPX-UKXjl_M&ct=0&urls=95.163.35.115%3B176.112.172.34&clientType=0&zs=43&id=7502049643131",
     "URLS_DIRECTAS": [
-      "https://ok6-11.vkuser.net/?expires=1796779825328&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.138&type=3&sig=x_eh1rXZyK0&ct=0&urls=95.163.35.115%3B176.112.172.34&clientType=0&zs=43&id=7502049643131"
+      "https://ok6-11.vkuser.net/?expires=1796838627779&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.138&type=3&sig=cPX-UKXjl_M&ct=0&urls=95.163.35.115%3B176.112.172.34&clientType=0&zs=43&id=7502049643131"
     ]
   },
   {
@@ -307,9 +305,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/8789493418619"
     ],
-    "URL_DIRECTA": "https://vd552.okcdn.ru/?expires=1796779827354&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.62&type=3&sig=iJtgrVTEN3U&ct=0&urls=95.163.35.19&clientType=0&zs=43&id=7475416992379&rjr=8",
+    "URL_DIRECTA": "https://vd552.okcdn.ru/?expires=1796838629921&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.62&type=3&sig=kfFI_utpZRE&ct=0&urls=95.163.35.19&clientType=0&zs=43&id=7475416992379&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd552.okcdn.ru/?expires=1796779827354&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.62&type=3&sig=iJtgrVTEN3U&ct=0&urls=95.163.35.19&clientType=0&zs=43&id=7475416992379&rjr=8"
+      "https://vd552.okcdn.ru/?expires=1796838629921&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.62&type=3&sig=kfFI_utpZRE&ct=0&urls=95.163.35.19&clientType=0&zs=43&id=7475416992379&rjr=8"
     ]
   },
   {
@@ -331,9 +329,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/8702908959355"
     ],
-    "URL_DIRECTA": "https://vd291.okcdn.ru/?expires=1796779829752&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.66&type=3&sig=3GoD-diM-vo&ct=0&urls=185.180.203.29&clientType=0&zs=43&id=7450541886075&rjr=8&scl=5",
+    "URL_DIRECTA": "https://vd291.okcdn.ru/?expires=1796838633832&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.66&type=3&sig=-iEqUpma7og&ct=0&urls=185.180.203.29&clientType=0&zs=43&id=7450541886075&rjr=8&scl=5",
     "URLS_DIRECTAS": [
-      "https://vd291.okcdn.ru/?expires=1796779829752&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.66&type=3&sig=3GoD-diM-vo&ct=0&urls=185.180.203.29&clientType=0&zs=43&id=7450541886075&rjr=8&scl=5"
+      "https://vd291.okcdn.ru/?expires=1796838633832&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.66&type=3&sig=-iEqUpma7og&ct=0&urls=185.180.203.29&clientType=0&zs=43&id=7450541886075&rjr=8&scl=5"
     ]
   },
   {
@@ -355,10 +353,8 @@
     "URLS_OKRU": [
       "https://ok.ru/video/8605591014011"
     ],
-    "URL_DIRECTA": "https://ok6-12.vkuser.net/?expires=1796779831782&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.139&type=3&sig=ElaSanXwXYY&ct=0&urls=95.163.35.37%3B176.112.172.77&clientType=0&zs=43&id=7430781930107",
-    "URLS_DIRECTAS": [
-      "https://ok6-12.vkuser.net/?expires=1796779831782&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.139&type=3&sig=ElaSanXwXYY&ct=0&urls=95.163.35.37%3B176.112.172.77&clientType=0&zs=43&id=7430781930107"
-    ]
+    "URL_DIRECTA": "",
+    "URLS_DIRECTAS": []
   },
   {
     "CATEGORIA": "DISNEY_PIXAR",
@@ -379,9 +375,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/8482230504031"
     ],
-    "URL_DIRECTA": "https://vd371.okcdn.ru/?expires=1796779834199&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.84&type=3&sig=raZszKipqrM&ct=0&urls=185.180.203.44&clientType=0&zs=43&id=7283102583391&rjr=8",
+    "URL_DIRECTA": "https://vd371.okcdn.ru/?expires=1796838639616&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.84&type=3&sig=Rqsbfk6HV28&ct=0&urls=185.180.203.44&clientType=0&zs=43&id=7283102583391&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd371.okcdn.ru/?expires=1796779834199&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.84&type=3&sig=raZszKipqrM&ct=0&urls=185.180.203.44&clientType=0&zs=43&id=7283102583391&rjr=8"
+      "https://vd371.okcdn.ru/?expires=1796838639616&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.84&type=3&sig=Rqsbfk6HV28&ct=0&urls=185.180.203.44&clientType=0&zs=43&id=7283102583391&rjr=8"
     ]
   },
   {
@@ -403,9 +399,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/6262620621315"
     ],
-    "URL_DIRECTA": "https://vd437.okcdn.ru/?expires=1796779836173&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.57&type=3&sig=bLe22ssZtgM&ct=0&urls=95.163.35.120&clientType=0&zs=43&id=5283225340419&rjr=8",
+    "URL_DIRECTA": "https://vd437.okcdn.ru/?expires=1796838641850&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.57&type=3&sig=JAhhRrrqdNU&ct=0&urls=185.180.203.98&clientType=0&zs=43&id=5283225340419&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd437.okcdn.ru/?expires=1796779836173&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.57&type=3&sig=bLe22ssZtgM&ct=0&urls=95.163.35.120&clientType=0&zs=43&id=5283225340419&rjr=8"
+      "https://vd437.okcdn.ru/?expires=1796838641850&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.57&type=3&sig=JAhhRrrqdNU&ct=0&urls=185.180.203.98&clientType=0&zs=43&id=5283225340419&rjr=8"
     ]
   },
   {
@@ -427,9 +423,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/6252798544387"
     ],
-    "URL_DIRECTA": "https://vd678.okcdn.ru/?expires=1796779838255&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.29&type=3&sig=_BcQUCpibh8&ct=0&urls=185.180.203.29&clientType=0&zs=43&id=5267371919875&rjr=8",
+    "URL_DIRECTA": "https://vd678.okcdn.ru/?expires=1796838644443&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.29&type=3&sig=a0Paca-XMjc&ct=0&urls=185.226.55.13&clientType=0&zs=43&id=5267371919875&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd678.okcdn.ru/?expires=1796779838255&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.29&type=3&sig=_BcQUCpibh8&ct=0&urls=185.180.203.29&clientType=0&zs=43&id=5267371919875&rjr=8"
+      "https://vd678.okcdn.ru/?expires=1796838644443&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.29&type=3&sig=a0Paca-XMjc&ct=0&urls=185.226.55.13&clientType=0&zs=43&id=5267371919875&rjr=8"
     ]
   },
   {
@@ -451,8 +447,10 @@
     "URLS_OKRU": [
       "https://ok.ru/video/6252344904195"
     ],
-    "URL_DIRECTA": "",
-    "URLS_DIRECTAS": []
+    "URL_DIRECTA": "https://ok6-8.vkuser.net/?expires=1796838647191&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.135&type=3&sig=_6D2P2vKenw&ct=0&urls=95.163.35.61%3B178.237.23.31&clientType=0&zs=43&id=6382308231683",
+    "URLS_DIRECTAS": [
+      "https://ok6-8.vkuser.net/?expires=1796838647191&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.135&type=3&sig=_6D2P2vKenw&ct=0&urls=95.163.35.61%3B178.237.23.31&clientType=0&zs=43&id=6382308231683"
+    ]
   },
   {
     "CATEGORIA": "DISNEY_PIXAR",
@@ -473,9 +471,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/6265077303869"
     ],
-    "URL_DIRECTA": "https://ok6-1.vkuser.net/?expires=1796779864817&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.128&type=7&sig=0NIOD9CmAzQ&ct=0&urls=178.237.23.72%3B185.180.203.68&clientType=0&zs=43&id=5312077892157",
+    "URL_DIRECTA": "https://ok6-1.vkuser.net/?expires=1796838683407&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.128&type=7&sig=V3sIGlNBFRw&ct=0&urls=178.237.23.72%3B185.180.203.68&clientType=0&zs=43&id=5312077892157",
     "URLS_DIRECTAS": [
-      "https://ok6-1.vkuser.net/?expires=1796779864817&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.128&type=7&sig=0NIOD9CmAzQ&ct=0&urls=178.237.23.72%3B185.180.203.68&clientType=0&zs=43&id=5312077892157"
+      "https://ok6-1.vkuser.net/?expires=1796838683407&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.128&type=7&sig=V3sIGlNBFRw&ct=0&urls=178.237.23.72%3B185.180.203.68&clientType=0&zs=43&id=5312077892157"
     ]
   },
   {
@@ -497,9 +495,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/6206536157757"
     ],
-    "URL_DIRECTA": "https://vd407.okcdn.ru/?expires=1796779866739&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=178.237.29.2&type=7&sig=vLP2K3pgiSA&ct=0&urls=178.237.29.134&clientType=0&zs=43&id=5223641385533&rjr=8",
+    "URL_DIRECTA": "https://vd407.okcdn.ru/?expires=1796838686171&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=178.237.29.2&type=7&sig=bcD457dTTOI&ct=0&urls=178.237.29.134&clientType=0&zs=43&id=5223641385533&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd407.okcdn.ru/?expires=1796779866739&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=178.237.29.2&type=7&sig=vLP2K3pgiSA&ct=0&urls=178.237.29.134&clientType=0&zs=43&id=5223641385533&rjr=8"
+      "https://vd407.okcdn.ru/?expires=1796838686171&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=178.237.29.2&type=7&sig=bcD457dTTOI&ct=0&urls=178.237.29.134&clientType=0&zs=43&id=5223641385533&rjr=8"
     ]
   },
   {
@@ -543,10 +541,8 @@
     "URLS_OKRU": [
       "https://ok.ru/video/5729921141461"
     ],
-    "URL_DIRECTA": "https://vd299.okcdn.ru/?expires=1796780113421&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.53&type=3&sig=1kn9v6TX0As&ct=0&urls=176.112.172.20&clientType=0&zs=43&id=898592082548&rjr=8",
-    "URLS_DIRECTAS": [
-      "https://vd299.okcdn.ru/?expires=1796780113421&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.53&type=3&sig=1kn9v6TX0As&ct=0&urls=176.112.172.20&clientType=0&zs=43&id=898592082548&rjr=8"
-    ]
+    "URL_DIRECTA": "",
+    "URLS_DIRECTAS": []
   },
   {
     "CATEGORIA": "DISNEY_PIXAR",
@@ -567,9 +563,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/6829586909893"
     ],
-    "URL_DIRECTA": "https://vd367.okcdn.ru/?expires=1796780115133&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.93&type=4&sig=ggGUAHQX90s&ct=0&urls=176.112.172.84&clientType=0&zs=43&id=6080151096005&rjr=8",
+    "URL_DIRECTA": "https://vd367.okcdn.ru/?expires=1796839071603&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.93&type=4&sig=Mm27qPUgIP8&ct=0&urls=176.112.172.84&clientType=0&zs=43&id=6080151096005&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd367.okcdn.ru/?expires=1796780115133&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.93&type=4&sig=ggGUAHQX90s&ct=0&urls=176.112.172.84&clientType=0&zs=43&id=6080151096005&rjr=8"
+      "https://vd367.okcdn.ru/?expires=1796839071603&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.93&type=4&sig=Mm27qPUgIP8&ct=0&urls=176.112.172.84&clientType=0&zs=43&id=6080151096005&rjr=8"
     ]
   },
   {
@@ -591,9 +587,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/12453367515845"
     ],
-    "URL_DIRECTA": "https://vd504.okcdn.ru/?expires=1796780117132&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.14&type=3&sig=b_wAI1NRF84&ct=0&urls=178.237.29.131&clientType=0&zs=43&id=7646456384221&rjr=8",
+    "URL_DIRECTA": "https://vd504.okcdn.ru/?expires=1796839076308&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.14&type=3&sig=rKLIP_cfsCQ&ct=0&urls=178.237.29.131&clientType=0&zs=43&id=7646456384221&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd504.okcdn.ru/?expires=1796780117132&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.14&type=3&sig=b_wAI1NRF84&ct=0&urls=178.237.29.131&clientType=0&zs=43&id=7646456384221&rjr=8"
+      "https://vd504.okcdn.ru/?expires=1796839076308&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.14&type=3&sig=rKLIP_cfsCQ&ct=0&urls=178.237.29.131&clientType=0&zs=43&id=7646456384221&rjr=8"
     ]
   },
   {
@@ -615,9 +611,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/6999825713708"
     ],
-    "URL_DIRECTA": "https://ok6-4.vkuser.net/?expires=1796780119053&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.131&type=3&subId=5978054855212&sig=iAI76PQLkVk&ct=0&urls=176.112.172.65%3B185.226.55.52&clientType=0&zs=43&id=5978054855212",
+    "URL_DIRECTA": "https://vd290.okcdn.ru/?expires=1796839079307&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.65&type=3&subId=5978054855212&sig=hiRtIP6bApo&ct=0&urls=95.163.35.19&clientType=0&zs=43&id=5978054855212&rjr=8",
     "URLS_DIRECTAS": [
-      "https://ok6-4.vkuser.net/?expires=1796780119053&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.131&type=3&subId=5978054855212&sig=iAI76PQLkVk&ct=0&urls=176.112.172.65%3B185.226.55.52&clientType=0&zs=43&id=5978054855212"
+      "https://vd290.okcdn.ru/?expires=1796839079307&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.65&type=3&subId=5978054855212&sig=hiRtIP6bApo&ct=0&urls=95.163.35.19&clientType=0&zs=43&id=5978054855212&rjr=8"
     ]
   },
   {
@@ -639,8 +635,10 @@
     "URLS_OKRU": [
       "https://ok.ru/video/9937357966062"
     ],
-    "URL_DIRECTA": "",
-    "URLS_DIRECTAS": []
+    "URL_DIRECTA": "https://vd713.okcdn.ru/?expires=1796839081540&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.29&type=3&sig=Se4iYuQ_8ME&ct=0&urls=95.163.35.71&clientType=0&zs=43&id=8690673453806&rjr=8",
+    "URLS_DIRECTAS": [
+      "https://vd713.okcdn.ru/?expires=1796839081540&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.29&type=3&sig=Se4iYuQ_8ME&ct=0&urls=95.163.35.71&clientType=0&zs=43&id=8690673453806&rjr=8"
+    ]
   },
   {
     "CATEGORIA": "DISNEY_PIXAR",
@@ -661,9 +659,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/10074531302126"
     ],
-    "URL_DIRECTA": "https://vd760.okcdn.ru/?expires=1796780125387&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.37&type=3&sig=l_PjHYgZT20&ct=0&urls=178.237.23.75&clientType=0&zs=43&id=8882940087022&rjr=8",
+    "URL_DIRECTA": "https://ok6-11.vkuser.net/?expires=1796839086390&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.138&type=3&sig=LTT4i2eXivc&ct=0&urls=95.163.35.37%3B178.237.23.75&clientType=0&zs=43&id=8882940087022",
     "URLS_DIRECTAS": [
-      "https://vd760.okcdn.ru/?expires=1796780125387&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.37&type=3&sig=l_PjHYgZT20&ct=0&urls=178.237.23.75&clientType=0&zs=43&id=8882940087022&rjr=8"
+      "https://ok6-11.vkuser.net/?expires=1796839086390&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.138&type=3&sig=LTT4i2eXivc&ct=0&urls=95.163.35.37%3B178.237.23.75&clientType=0&zs=43&id=8882940087022"
     ]
   },
   {
@@ -685,9 +683,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/12257566984942"
     ],
-    "URL_DIRECTA": "https://vd751.okcdn.ru/?expires=1796780127724&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.28&type=7&sig=YXHEq_I7Wg0&ct=0&urls=178.237.29.8&clientType=0&zs=43&id=11689052474094&rjr=11",
+    "URL_DIRECTA": "https://vd751.okcdn.ru/?expires=1796839089573&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.28&type=7&sig=QIwg9e0Fd4Q&ct=0&urls=178.237.29.8&clientType=0&zs=43&id=11689052474094&rjr=11",
     "URLS_DIRECTAS": [
-      "https://vd751.okcdn.ru/?expires=1796780127724&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.28&type=7&sig=YXHEq_I7Wg0&ct=0&urls=178.237.29.8&clientType=0&zs=43&id=11689052474094&rjr=11"
+      "https://vd751.okcdn.ru/?expires=1796839089573&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.28&type=7&sig=QIwg9e0Fd4Q&ct=0&urls=178.237.29.8&clientType=0&zs=43&id=11689052474094&rjr=11"
     ]
   },
   {
@@ -709,9 +707,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/10426038487790"
     ],
-    "URL_DIRECTA": "https://ok6-11.vkuser.net/?expires=1796780129751&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.138&type=7&sig=dsaqrhnMTAU&ct=0&urls=95.163.35.37%3B185.180.203.29&clientType=0&zs=43&id=9368143661806",
+    "URL_DIRECTA": "https://ok6-11.vkuser.net/?expires=1796839094788&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.138&type=7&sig=gS82-CfEEqo&ct=0&urls=95.163.35.37%3B185.180.203.29&clientType=0&zs=43&id=9368143661806",
     "URLS_DIRECTAS": [
-      "https://ok6-11.vkuser.net/?expires=1796780129751&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.138&type=7&sig=dsaqrhnMTAU&ct=0&urls=95.163.35.37%3B185.180.203.29&clientType=0&zs=43&id=9368143661806"
+      "https://ok6-11.vkuser.net/?expires=1796839094788&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.138&type=7&sig=gS82-CfEEqo&ct=0&urls=95.163.35.37%3B185.180.203.29&clientType=0&zs=43&id=9368143661806"
     ]
   },
   {
@@ -733,9 +731,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/8517949131359"
     ],
-    "URL_DIRECTA": "https://vd728.okcdn.ru/?expires=1796780131714&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.5&type=2&sig=p5UP5P5AVUg&ct=0&urls=185.226.55.46&clientType=0&zs=43&id=7311169161823&rjr=8",
+    "URL_DIRECTA": "https://vd728.okcdn.ru/?expires=1796839097695&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.5&type=2&sig=-seEooxir54&ct=0&urls=185.180.203.106&clientType=0&zs=43&id=7311169161823&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd728.okcdn.ru/?expires=1796780131714&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.5&type=2&sig=p5UP5P5AVUg&ct=0&urls=185.226.55.46&clientType=0&zs=43&id=7311169161823&rjr=8"
+      "https://vd728.okcdn.ru/?expires=1796839097695&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.5&type=2&sig=-seEooxir54&ct=0&urls=185.180.203.106&clientType=0&zs=43&id=7311169161823&rjr=8"
     ]
   },
   {
@@ -779,8 +777,10 @@
     "URLS_OKRU": [
       "https://ok.ru/video/4199574604393"
     ],
-    "URL_DIRECTA": "",
-    "URLS_DIRECTAS": []
+    "URL_DIRECTA": "https://vd641.okcdn.ru/?expires=1796839101432&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.38&type=3&sig=eJ3x3n-scAU&ct=0&urls=178.237.29.64&clientType=0&zs=43&id=6285940623977&rjr=8",
+    "URLS_DIRECTAS": [
+      "https://vd641.okcdn.ru/?expires=1796839101432&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.38&type=3&sig=eJ3x3n-scAU&ct=0&urls=178.237.29.64&clientType=0&zs=43&id=6285940623977&rjr=8"
+    ]
   },
   {
     "CATEGORIA": "DISNEY_PIXAR",
@@ -801,10 +801,8 @@
     "URLS_OKRU": [
       "https://ok.ru/video/5111799155305"
     ],
-    "URL_DIRECTA": "https://vd730.okcdn.ru/?expires=1796780136559&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.7&type=3&sig=lm_H-SLqqD8&ct=0&urls=185.180.203.14&clientType=0&zs=43&id=6068149619305&rjr=8",
-    "URLS_DIRECTAS": [
-      "https://vd730.okcdn.ru/?expires=1796780136559&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.7&type=3&sig=lm_H-SLqqD8&ct=0&urls=185.180.203.14&clientType=0&zs=43&id=6068149619305&rjr=8"
-    ]
+    "URL_DIRECTA": "",
+    "URLS_DIRECTAS": []
   },
   {
     "CATEGORIA": "DISNEY_PIXAR",
@@ -825,9 +823,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/4252164819561"
     ],
-    "URL_DIRECTA": "https://vd347.okcdn.ru/?expires=1796780145289&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.40&type=3&sig=I54KX1-nv10&ct=0&urls=185.180.203.34&clientType=0&zs=43&id=21876974815838&rjr=8",
+    "URL_DIRECTA": "https://vd347.okcdn.ru/?expires=1796839117333&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.40&type=3&sig=3LJqrmz7bRw&ct=0&urls=185.180.203.34&clientType=0&zs=43&id=21876974815838&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd347.okcdn.ru/?expires=1796780145289&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.40&type=3&sig=I54KX1-nv10&ct=0&urls=185.180.203.34&clientType=0&zs=43&id=21876974815838&rjr=8"
+      "https://vd347.okcdn.ru/?expires=1796839117333&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.40&type=3&sig=3LJqrmz7bRw&ct=0&urls=185.180.203.34&clientType=0&zs=43&id=21876974815838&rjr=8"
     ]
   },
   {
@@ -849,10 +847,8 @@
     "URLS_OKRU": [
       "https://ok.ru/video/4196894640745"
     ],
-    "URL_DIRECTA": "https://vd375.okcdn.ru/?expires=1796780157219&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.88&type=3&subId=3274431466089&sig=Xl2KawL50MQ&ct=0&urls=185.180.203.125&clientType=0&zs=43&id=3274431466089&rjr=8",
-    "URLS_DIRECTAS": [
-      "https://vd375.okcdn.ru/?expires=1796780157219&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.88&type=3&subId=3274431466089&sig=Xl2KawL50MQ&ct=0&urls=185.180.203.125&clientType=0&zs=43&id=3274431466089&rjr=8"
-    ]
+    "URL_DIRECTA": "",
+    "URLS_DIRECTAS": []
   },
   {
     "CATEGORIA": "DISNEY_PIXAR",
@@ -873,9 +869,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/8806404000379"
     ],
-    "URL_DIRECTA": "https://vd471.okcdn.ru/?expires=1796780160963&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.120&type=3&sig=nmb4UJIBK2I&ct=0&urls=95.163.35.80&clientType=0&zs=43&id=7497320630907&rjr=8",
+    "URL_DIRECTA": "https://vd471.okcdn.ru/?expires=1796839143663&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.120&type=3&sig=Ihn-fhL1dqM&ct=0&urls=95.163.35.80&clientType=0&zs=43&id=7497320630907&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd471.okcdn.ru/?expires=1796780160963&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.120&type=3&sig=nmb4UJIBK2I&ct=0&urls=95.163.35.80&clientType=0&zs=43&id=7497320630907&rjr=8"
+      "https://vd471.okcdn.ru/?expires=1796839143663&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.120&type=3&sig=Ihn-fhL1dqM&ct=0&urls=95.163.35.80&clientType=0&zs=43&id=7497320630907&rjr=8"
     ]
   },
   {
@@ -897,9 +893,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/8766431955579"
     ],
-    "URL_DIRECTA": "https://vd258.okcdn.ru/?expires=1796780165085&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.40&type=3&sig=0x9O2ZR14Do&ct=0&urls=178.237.29.128&clientType=0&zs=43&id=7463409748603&rjr=8",
+    "URL_DIRECTA": "https://vd258.okcdn.ru/?expires=1796839149062&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.40&type=3&sig=fT1E75Cbj_4&ct=0&urls=178.237.23.38&clientType=0&zs=43&id=7463409748603&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd258.okcdn.ru/?expires=1796780165085&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.40&type=3&sig=0x9O2ZR14Do&ct=0&urls=178.237.29.128&clientType=0&zs=43&id=7463409748603&rjr=8"
+      "https://vd258.okcdn.ru/?expires=1796839149062&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.40&type=3&sig=fT1E75Cbj_4&ct=0&urls=178.237.23.38&clientType=0&zs=43&id=7463409748603&rjr=8"
     ]
   },
   {
@@ -921,9 +917,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/8806396398203"
     ],
-    "URL_DIRECTA": "https://vd623.okcdn.ru/?expires=1796780167075&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.22&type=3&sig=zV2rIua7CLk&ct=0&urls=95.163.35.42&clientType=0&zs=43&id=7497317223035&rjr=8",
+    "URL_DIRECTA": "https://vd527.okcdn.ru/?expires=1796839155569&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.37&type=3&sig=xsTUHc85jbQ&ct=0&urls=185.180.203.22&clientType=0&zs=43&id=7497317223035&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd623.okcdn.ru/?expires=1796780167075&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.22&type=3&sig=zV2rIua7CLk&ct=0&urls=95.163.35.42&clientType=0&zs=43&id=7497317223035&rjr=8"
+      "https://vd527.okcdn.ru/?expires=1796839155569&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.37&type=3&sig=xsTUHc85jbQ&ct=0&urls=185.180.203.22&clientType=0&zs=43&id=7497317223035&rjr=8"
     ]
   },
   {
@@ -945,9 +941,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/7372458822324"
     ],
-    "URL_DIRECTA": "https://ok6-4.vkuser.net/?expires=1796780179817&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.131&type=3&sig=3LGjGwc3Z4g&ct=0&urls=176.112.172.85%3B178.237.23.52&clientType=0&zs=43&id=15173147167412",
+    "URL_DIRECTA": "https://vd380.okcdn.ru/?expires=1796839172315&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.85&type=3&sig=TcMaytijS-U&ct=0&urls=178.237.23.52&clientType=0&zs=43&id=15173147167412&rjr=8",
     "URLS_DIRECTAS": [
-      "https://ok6-4.vkuser.net/?expires=1796780179817&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.131&type=3&sig=3LGjGwc3Z4g&ct=0&urls=176.112.172.85%3B178.237.23.52&clientType=0&zs=43&id=15173147167412"
+      "https://vd380.okcdn.ru/?expires=1796839172315&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.85&type=3&sig=TcMaytijS-U&ct=0&urls=178.237.23.52&clientType=0&zs=43&id=15173147167412&rjr=8"
     ]
   },
   {
@@ -969,9 +965,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/6716857256628"
     ],
-    "URL_DIRECTA": "https://vd401.okcdn.ru/?expires=1796780181747&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.120&type=5&sig=luDPNDqMYeM&ct=0&urls=185.180.203.127&clientType=0&zs=43&id=5092831922868&rjr=8",
+    "URL_DIRECTA": "https://vd401.okcdn.ru/?expires=1796839177673&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.120&type=5&sig=IJ-75zVIkJk&ct=0&urls=185.180.203.127&clientType=0&zs=43&id=5092831922868&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd401.okcdn.ru/?expires=1796780181747&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.120&type=5&sig=luDPNDqMYeM&ct=0&urls=185.180.203.127&clientType=0&zs=43&id=5092831922868&rjr=8"
+      "https://vd401.okcdn.ru/?expires=1796839177673&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.120&type=5&sig=IJ-75zVIkJk&ct=0&urls=185.180.203.127&clientType=0&zs=43&id=5092831922868&rjr=8"
     ]
   },
   {
@@ -993,10 +989,8 @@
     "URLS_OKRU": [
       "https://ok.ru/video/10850705607348"
     ],
-    "URL_DIRECTA": "https://vd447.okcdn.ru/?expires=1796780183708&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.92&type=3&sig=numfAClOmr0&ct=0&urls=185.180.203.127&clientType=0&zs=43&id=9607634881204&rjr=8",
-    "URLS_DIRECTAS": [
-      "https://vd447.okcdn.ru/?expires=1796780183708&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.92&type=3&sig=numfAClOmr0&ct=0&urls=185.180.203.127&clientType=0&zs=43&id=9607634881204&rjr=8"
-    ]
+    "URL_DIRECTA": "",
+    "URLS_DIRECTAS": []
   },
   {
     "CATEGORIA": "DISNEY_PIXAR",
@@ -1017,9 +1011,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/10539364911796"
     ],
-    "URL_DIRECTA": "https://vd581.okcdn.ru/?expires=1796780185512&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.102&type=5&sig=sqLgMJAwxE4&ct=0&urls=185.180.203.18&clientType=0&zs=43&id=9205040810676&rjr=8",
+    "URL_DIRECTA": "https://vd619.okcdn.ru/?expires=1796839183060&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.18&type=5&sig=WJN-eB1ZxIw&ct=0&urls=185.226.55.102&clientType=0&zs=43&id=9205040810676&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd581.okcdn.ru/?expires=1796780185512&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.102&type=5&sig=sqLgMJAwxE4&ct=0&urls=185.180.203.18&clientType=0&zs=43&id=9205040810676&rjr=8"
+      "https://vd619.okcdn.ru/?expires=1796839183060&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.18&type=5&sig=WJN-eB1ZxIw&ct=0&urls=185.226.55.102&clientType=0&zs=43&id=9205040810676&rjr=8"
     ]
   },
   {
@@ -1041,8 +1035,10 @@
     "URLS_OKRU": [
       "https://ok.ru/video/10485507164852"
     ],
-    "URL_DIRECTA": "",
-    "URLS_DIRECTAS": []
+    "URL_DIRECTA": "https://vd436.okcdn.ru/?expires=1796839185346&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.56&type=3&sig=fNXAh09nPu4&ct=0&urls=185.180.203.18&clientType=0&zs=43&id=9135004060340&rjr=8",
+    "URLS_DIRECTAS": [
+      "https://vd436.okcdn.ru/?expires=1796839185346&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.56&type=3&sig=fNXAh09nPu4&ct=0&urls=185.180.203.18&clientType=0&zs=43&id=9135004060340&rjr=8"
+    ]
   },
   {
     "CATEGORIA": "DISNEY_PIXAR",
@@ -1063,9 +1059,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/10492782774964"
     ],
-    "URL_DIRECTA": "https://vd608.okcdn.ru/?expires=1796780189070&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.126&type=3&sig=-KLItIZHYWw&ct=0&urls=178.237.23.72&clientType=0&zs=43&id=9144147380916&rjr=8",
+    "URL_DIRECTA": "https://vd608.okcdn.ru/?expires=1796839187977&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.126&type=3&sig=Qb7Jd4rCJdQ&ct=0&urls=178.237.23.72&clientType=0&zs=43&id=9144147380916&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd608.okcdn.ru/?expires=1796780189070&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.126&type=3&sig=-KLItIZHYWw&ct=0&urls=178.237.23.72&clientType=0&zs=43&id=9144147380916&rjr=8"
+      "https://vd608.okcdn.ru/?expires=1796839187977&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.126&type=3&sig=Qb7Jd4rCJdQ&ct=0&urls=178.237.23.72&clientType=0&zs=43&id=9144147380916&rjr=8"
     ]
   },
   {
@@ -1087,9 +1083,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/7348980943540"
     ],
-    "URL_DIRECTA": "https://ok6-9.vkuser.net/?expires=1796780190981&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.136&type=3&sig=285VxEuAxlY&ct=0&urls=95.163.35.22%3B176.112.172.44&clientType=0&zs=43&id=5999581006516",
+    "URL_DIRECTA": "https://vd745.okcdn.ru/?expires=1796839189874&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.22&type=3&sig=WU1TP4PDxVI&ct=0&urls=176.112.172.44&clientType=0&zs=43&id=5999581006516&rjr=8",
     "URLS_DIRECTAS": [
-      "https://ok6-9.vkuser.net/?expires=1796780190981&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.136&type=3&sig=285VxEuAxlY&ct=0&urls=95.163.35.22%3B176.112.172.44&clientType=0&zs=43&id=5999581006516"
+      "https://vd745.okcdn.ru/?expires=1796839189874&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.22&type=3&sig=WU1TP4PDxVI&ct=0&urls=176.112.172.44&clientType=0&zs=43&id=5999581006516&rjr=8"
     ]
   },
   {
@@ -1111,9 +1107,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/7372413930164"
     ],
-    "URL_DIRECTA": "https://vd568.okcdn.ru/?expires=1796780192903&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.80&type=5&sig=ooatcEnLq7k&ct=0&urls=185.226.55.96&clientType=0&zs=43&id=6034999741108&rjr=8",
+    "URL_DIRECTA": "https://ok6-1.vkuser.net/?expires=1796839192523&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.128&type=5&sig=eoxSH2E3Njw&ct=0&urls=178.237.23.80%3B185.180.203.38&clientType=0&zs=43&id=6034999741108",
     "URLS_DIRECTAS": [
-      "https://vd568.okcdn.ru/?expires=1796780192903&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.80&type=5&sig=ooatcEnLq7k&ct=0&urls=185.226.55.96&clientType=0&zs=43&id=6034999741108&rjr=8"
+      "https://ok6-1.vkuser.net/?expires=1796839192523&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.128&type=5&sig=eoxSH2E3Njw&ct=0&urls=178.237.23.80%3B185.180.203.38&clientType=0&zs=43&id=6034999741108"
     ]
   },
   {
@@ -1135,8 +1131,10 @@
     "URLS_OKRU": [
       "https://ok.ru/video/9354960898740"
     ],
-    "URL_DIRECTA": "",
-    "URLS_DIRECTAS": []
+    "URL_DIRECTA": "https://vd560.okcdn.ru/?expires=1796839194582&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.94&type=3&sig=UdbaARFDXWI&ct=0&urls=95.163.35.56&clientType=0&zs=43&id=7598029474484&rjr=8",
+    "URLS_DIRECTAS": [
+      "https://vd560.okcdn.ru/?expires=1796839194582&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.94&type=3&sig=UdbaARFDXWI&ct=0&urls=95.163.35.56&clientType=0&zs=43&id=7598029474484&rjr=8"
+    ]
   },
   {
     "CATEGORIA": "DISNEY_PIXAR",
@@ -1157,8 +1155,10 @@
     "URLS_OKRU": [
       "https://ok.ru/video/9961396767470"
     ],
-    "URL_DIRECTA": "",
-    "URLS_DIRECTAS": []
+    "URL_DIRECTA": "https://vd699.okcdn.ru/?expires=1796839197776&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.15&type=3&sig=FMInYXi9l9c&ct=0&urls=95.163.35.18&clientType=0&zs=43&id=8722925947630&rjr=8",
+    "URLS_DIRECTAS": [
+      "https://vd699.okcdn.ru/?expires=1796839197776&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.15&type=3&sig=FMInYXi9l9c&ct=0&urls=95.163.35.18&clientType=0&zs=43&id=8722925947630&rjr=8"
+    ]
   },
   {
     "CATEGORIA": "DISNEY_PIXAR",
@@ -1179,9 +1179,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/9233605003878"
     ],
-    "URL_DIRECTA": "https://vd623.okcdn.ru/?expires=1796780198030&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.22&type=4&sig=QQkHT3cKJDI&ct=0&urls=185.226.55.35&clientType=0&zs=43&id=7389635480166&rjr=8",
+    "URL_DIRECTA": "https://vd623.okcdn.ru/?expires=1796839200115&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.22&type=4&sig=OLIJKE6NxBU&ct=0&urls=185.226.55.35&clientType=0&zs=43&id=7389635480166&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd623.okcdn.ru/?expires=1796780198030&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.22&type=4&sig=QQkHT3cKJDI&ct=0&urls=185.226.55.35&clientType=0&zs=43&id=7389635480166&rjr=8"
+      "https://vd623.okcdn.ru/?expires=1796839200115&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.22&type=4&sig=OLIJKE6NxBU&ct=0&urls=185.226.55.35&clientType=0&zs=43&id=7389635480166&rjr=8"
     ]
   },
   {
@@ -1203,9 +1203,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/10567398197862"
     ],
-    "URL_DIRECTA": "https://vd750.okcdn.ru/?expires=1796780207546&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.27&type=3&sig=dnQ6yJ0M0Ak&ct=0&urls=185.226.55.54&clientType=0&zs=43&id=9290550610534&rjr=8",
+    "URL_DIRECTA": "https://vd544.okcdn.ru/?expires=1796839213098&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.54&type=3&sig=HBTCl5vu5xc&ct=0&urls=95.163.35.27&clientType=0&zs=43&id=9290550610534&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd750.okcdn.ru/?expires=1796780207546&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.27&type=3&sig=dnQ6yJ0M0Ak&ct=0&urls=185.226.55.54&clientType=0&zs=43&id=9290550610534&rjr=8"
+      "https://vd544.okcdn.ru/?expires=1796839213098&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.54&type=3&sig=HBTCl5vu5xc&ct=0&urls=95.163.35.27&clientType=0&zs=43&id=9290550610534&rjr=8"
     ]
   },
   {
@@ -1227,9 +1227,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/9235972360806"
     ],
-    "URL_DIRECTA": "https://vd714.okcdn.ru/?expires=1796780209454&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.30&type=4&sig=9TgtdqPHXC4&ct=0&urls=185.226.55.19&clientType=0&zs=43&id=7393111706214&rjr=8",
+    "URL_DIRECTA": "https://vd714.okcdn.ru/?expires=1796839215417&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.30&type=4&sig=dIEYUfl7dZo&ct=0&urls=185.226.55.19&clientType=0&zs=43&id=7393111706214&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd714.okcdn.ru/?expires=1796780209454&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.30&type=4&sig=9TgtdqPHXC4&ct=0&urls=185.226.55.19&clientType=0&zs=43&id=7393111706214&rjr=8"
+      "https://vd714.okcdn.ru/?expires=1796839215417&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.30&type=4&sig=dIEYUfl7dZo&ct=0&urls=185.226.55.19&clientType=0&zs=43&id=7393111706214&rjr=8"
     ]
   },
   {
@@ -1251,8 +1251,10 @@
     "URLS_OKRU": [
       "https://ok.ru/video/9233604872806"
     ],
-    "URL_DIRECTA": "",
-    "URLS_DIRECTAS": []
+    "URL_DIRECTA": "https://vd485.okcdn.ru/?expires=1796839217987&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.111&type=4&sig=cqw6LVm3Gt8&ct=0&urls=178.237.29.129&clientType=0&zs=43&id=7389612477030&rjr=8",
+    "URLS_DIRECTAS": [
+      "https://vd485.okcdn.ru/?expires=1796839217987&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.111&type=4&sig=cqw6LVm3Gt8&ct=0&urls=178.237.29.129&clientType=0&zs=43&id=7389612477030&rjr=8"
+    ]
   },
   {
     "CATEGORIA": "DISNEY_PIXAR",
@@ -1273,9 +1275,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/7836428864102"
     ],
-    "URL_DIRECTA": "https://vd611.okcdn.ru/?expires=1796780212943&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=178.237.29.66&type=3&sig=BCF9BhdapkA&ct=0&urls=185.180.203.99&clientType=0&zs=43&id=6833247029862&rjr=8&scl=5",
+    "URL_DIRECTA": "https://vd611.okcdn.ru/?expires=1796839220398&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=178.237.29.66&type=3&sig=mhwAQov-2PA&ct=0&urls=185.180.203.99&clientType=0&zs=43&id=6833247029862&rjr=8&scl=5",
     "URLS_DIRECTAS": [
-      "https://vd611.okcdn.ru/?expires=1796780212943&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=178.237.29.66&type=3&sig=BCF9BhdapkA&ct=0&urls=185.180.203.99&clientType=0&zs=43&id=6833247029862&rjr=8&scl=5"
+      "https://vd611.okcdn.ru/?expires=1796839220398&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=178.237.29.66&type=3&sig=mhwAQov-2PA&ct=0&urls=185.180.203.99&clientType=0&zs=43&id=6833247029862&rjr=8&scl=5"
     ]
   },
   {
@@ -1297,9 +1299,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/7120166455910"
     ],
-    "URL_DIRECTA": "https://vd563.okcdn.ru/?expires=1796780218745&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.75&type=3&sig=GdRl8GWs5aQ&ct=0&urls=185.226.55.23&clientType=0&zs=43&id=5702771673702&rjr=8",
+    "URL_DIRECTA": "https://vd513.okcdn.ru/?expires=1796839227701&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.23&type=3&sig=hWKwALA-Kl8&ct=0&urls=178.237.23.75&clientType=0&zs=43&id=5702771673702&rjr=11",
     "URLS_DIRECTAS": [
-      "https://vd563.okcdn.ru/?expires=1796780218745&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.75&type=3&sig=GdRl8GWs5aQ&ct=0&urls=185.226.55.23&clientType=0&zs=43&id=5702771673702&rjr=8"
+      "https://vd513.okcdn.ru/?expires=1796839227701&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.23&type=3&sig=hWKwALA-Kl8&ct=0&urls=178.237.23.75&clientType=0&zs=43&id=5702771673702&rjr=11"
     ]
   },
   {
@@ -1321,10 +1323,8 @@
     "URLS_OKRU": [
       "https://ok.ru/video/7031625943654"
     ],
-    "URL_DIRECTA": "https://vd348.okcdn.ru/?expires=1796780220654&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.79&type=1&sig=ySW80tFZG38&ct=0&urls=176.112.172.29&clientType=0&zs=43&id=5551455537766&rjr=8",
-    "URLS_DIRECTAS": [
-      "https://vd348.okcdn.ru/?expires=1796780220654&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.79&type=1&sig=ySW80tFZG38&ct=0&urls=176.112.172.29&clientType=0&zs=43&id=5551455537766&rjr=8"
-    ]
+    "URL_DIRECTA": "",
+    "URLS_DIRECTAS": []
   },
   {
     "CATEGORIA": "DISNEY_PIXAR",
@@ -1345,9 +1345,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/7025372957286"
     ],
-    "URL_DIRECTA": "https://vd408.okcdn.ru/?expires=1796780222313&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=178.237.29.1&type=3&sig=eIZxp9JWwxU&ct=0&urls=95.163.35.3&clientType=0&zs=43&id=17991133760102&rjr=8",
+    "URL_DIRECTA": "https://ok6-6.vkuser.net/?expires=1796839231730&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.133&type=3&sig=71jr2ZDIGS8&ct=0&urls=176.112.172.35%3B178.237.29.1&clientType=0&zs=43&id=17991133760102",
     "URLS_DIRECTAS": [
-      "https://vd408.okcdn.ru/?expires=1796780222313&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=178.237.29.1&type=3&sig=eIZxp9JWwxU&ct=0&urls=95.163.35.3&clientType=0&zs=43&id=17991133760102&rjr=8"
+      "https://ok6-6.vkuser.net/?expires=1796839231730&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.133&type=3&sig=71jr2ZDIGS8&ct=0&urls=176.112.172.35%3B178.237.29.1&clientType=0&zs=43&id=17991133760102"
     ]
   },
   {
@@ -1369,9 +1369,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/9365077822076"
     ],
-    "URL_DIRECTA": "https://vd265.okcdn.ru/?expires=1796780224282&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.48&type=5&sig=TGN6C1L3cp0&ct=0&urls=178.237.29.133&clientType=0&zs=43&id=7958503361221&rjr=8",
+    "URL_DIRECTA": "https://vd355.okcdn.ru/?expires=1796839234704&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=178.237.29.133&type=5&sig=MCvd3H2MMTE&ct=0&urls=176.112.172.48&clientType=0&zs=43&id=7958503361221&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd265.okcdn.ru/?expires=1796780224282&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.48&type=5&sig=TGN6C1L3cp0&ct=0&urls=178.237.29.133&clientType=0&zs=43&id=7958503361221&rjr=8"
+      "https://vd355.okcdn.ru/?expires=1796839234704&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=178.237.29.133&type=5&sig=MCvd3H2MMTE&ct=0&urls=176.112.172.48&clientType=0&zs=43&id=7958503361221&rjr=8"
     ]
   },
   {
@@ -1393,9 +1393,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/9365085489788"
     ],
-    "URL_DIRECTA": "https://vd746.okcdn.ru/?expires=1796780226263&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.23&type=3&sig=TMyO5U6m4CQ&ct=0&urls=178.237.23.17&clientType=0&zs=43&id=7958527281861&rjr=8",
+    "URL_DIRECTA": "https://vd746.okcdn.ru/?expires=1796839238507&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.23&type=3&sig=H-U32dKybRw&ct=0&urls=185.180.203.43&clientType=0&zs=43&id=7958527281861&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd746.okcdn.ru/?expires=1796780226263&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.23&type=3&sig=TMyO5U6m4CQ&ct=0&urls=178.237.23.17&clientType=0&zs=43&id=7958527281861&rjr=8"
+      "https://vd746.okcdn.ru/?expires=1796839238507&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.23&type=3&sig=H-U32dKybRw&ct=0&urls=185.180.203.43&clientType=0&zs=43&id=7958527281861&rjr=8"
     ]
   },
   {
@@ -1417,9 +1417,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/9026294516348"
     ],
-    "URL_DIRECTA": "https://vd360.okcdn.ru/?expires=1796780227979&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.125&type=5&sig=uDhDGVD7vxI&ct=0&urls=185.226.55.23&clientType=0&zs=43&id=7630161709692&rjr=8",
+    "URL_DIRECTA": "https://vd360.okcdn.ru/?expires=1796839240658&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.125&type=5&sig=BmgCIf35d1c&ct=0&urls=176.112.172.14&clientType=0&zs=43&id=7630161709692&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd360.okcdn.ru/?expires=1796780227979&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.125&type=5&sig=uDhDGVD7vxI&ct=0&urls=185.226.55.23&clientType=0&zs=43&id=7630161709692&rjr=8"
+      "https://vd360.okcdn.ru/?expires=1796839240658&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.125&type=5&sig=BmgCIf35d1c&ct=0&urls=176.112.172.14&clientType=0&zs=43&id=7630161709692&rjr=8"
     ]
   },
   {
@@ -1441,9 +1441,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/9026024376956"
     ],
-    "URL_DIRECTA": "https://vd217.okcdn.ru/?expires=1796780229877&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.57&type=3&sig=ZeKxObtc4Uc&ct=0&urls=178.237.23.57&clientType=0&zs=43&id=8611882273404&rjr=8",
+    "URL_DIRECTA": "https://vd217.okcdn.ru/?expires=1796839242712&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.57&type=3&sig=CB9KwaM3FUY&ct=0&urls=185.226.55.38&clientType=0&zs=43&id=8611882273404&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd217.okcdn.ru/?expires=1796780229877&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.57&type=3&sig=ZeKxObtc4Uc&ct=0&urls=178.237.23.57&clientType=0&zs=43&id=8611882273404&rjr=8"
+      "https://vd217.okcdn.ru/?expires=1796839242712&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.57&type=3&sig=CB9KwaM3FUY&ct=0&urls=185.226.55.38&clientType=0&zs=43&id=8611882273404&rjr=8"
     ]
   },
   {
@@ -1465,9 +1465,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/9203068177020"
     ],
-    "URL_DIRECTA": "https://vd557.okcdn.ru/?expires=1796780231918&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.67&type=5&sig=yDegBxapXZw&ct=0&urls=185.180.203.121&clientType=0&zs=43&id=7881206794876&rjr=8",
+    "URL_DIRECTA": "https://vd557.okcdn.ru/?expires=1796839244836&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.67&type=5&sig=5j0xPky4StI&ct=0&urls=185.180.203.121&clientType=0&zs=43&id=7881206794876&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd557.okcdn.ru/?expires=1796780231918&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.67&type=5&sig=yDegBxapXZw&ct=0&urls=185.180.203.121&clientType=0&zs=43&id=7881206794876&rjr=8"
+      "https://vd557.okcdn.ru/?expires=1796839244836&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.67&type=5&sig=5j0xPky4StI&ct=0&urls=185.180.203.121&clientType=0&zs=43&id=7881206794876&rjr=8"
     ]
   },
   {
@@ -1489,9 +1489,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/7661082512038"
     ],
-    "URL_DIRECTA": "https://vd517.okcdn.ru/?expires=1796780266666&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.27&type=3&sig=XFv6aGbQD9U&ct=0&urls=176.112.172.64&clientType=0&zs=43&id=6725413636774&rjr=8",
+    "URL_DIRECTA": "https://ok6-15.vkuser.net/?expires=1796839298980&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.142&type=3&sig=PzA-kAvcHko&ct=0&urls=185.226.55.27%3B176.112.172.64&clientType=0&zs=43&id=6725413636774",
     "URLS_DIRECTAS": [
-      "https://vd517.okcdn.ru/?expires=1796780266666&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.27&type=3&sig=XFv6aGbQD9U&ct=0&urls=176.112.172.64&clientType=0&zs=43&id=6725413636774&rjr=8"
+      "https://ok6-15.vkuser.net/?expires=1796839298980&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.142&type=3&sig=PzA-kAvcHko&ct=0&urls=185.226.55.27%3B176.112.172.64&clientType=0&zs=43&id=6725413636774"
     ]
   },
   {
@@ -1513,9 +1513,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/7631739816614"
     ],
-    "URL_DIRECTA": "https://ok6-12.vkuser.net/?expires=1796780269306&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.139&type=3&sig=FLlwJp-CEvA&ct=0&urls=178.237.23.83%3B176.112.172.0&clientType=0&zs=43&id=6680610474662",
+    "URL_DIRECTA": "https://ok6-12.vkuser.net/?expires=1796839307859&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.139&type=3&sig=phompgqaHyg&ct=0&urls=178.237.23.83%3B176.112.172.0&clientType=0&zs=43&id=6680610474662",
     "URLS_DIRECTAS": [
-      "https://ok6-12.vkuser.net/?expires=1796780269306&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.139&type=3&sig=FLlwJp-CEvA&ct=0&urls=178.237.23.83%3B176.112.172.0&clientType=0&zs=43&id=6680610474662"
+      "https://ok6-12.vkuser.net/?expires=1796839307859&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.139&type=3&sig=phompgqaHyg&ct=0&urls=178.237.23.83%3B176.112.172.0&clientType=0&zs=43&id=6680610474662"
     ]
   },
   {
@@ -1537,10 +1537,8 @@
     "URLS_OKRU": [
       "https://ok.ru/video/2981669702310"
     ],
-    "URL_DIRECTA": "https://vd251.okcdn.ru/?expires=1796780271281&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.108&type=3&sig=HeqHMfo9xc8&ct=0&urls=176.112.172.6&clientType=0&zs=43&id=1498055183014&rjr=8",
-    "URLS_DIRECTAS": [
-      "https://vd251.okcdn.ru/?expires=1796780271281&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.108&type=3&sig=HeqHMfo9xc8&ct=0&urls=176.112.172.6&clientType=0&zs=43&id=1498055183014&rjr=8"
-    ]
+    "URL_DIRECTA": "",
+    "URLS_DIRECTAS": []
   },
   {
     "CATEGORIA": "DISNEY_PIXAR",
@@ -1561,9 +1559,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/3913671248550"
     ],
-    "URL_DIRECTA": "https://ok6-10.vkuser.net/?expires=1796780275796&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.137&type=3&sig=tJYDIuPIBUY&ct=0&urls=185.226.55.96%3B95.163.35.118&clientType=0&zs=43&id=2428863318694",
+    "URL_DIRECTA": "https://vd590.okcdn.ru/?expires=1796839314770&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.96&type=3&sig=yd4cZOn_7xk&ct=0&urls=95.163.35.118&clientType=0&zs=43&id=2428863318694&rjr=8",
     "URLS_DIRECTAS": [
-      "https://ok6-10.vkuser.net/?expires=1796780275796&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.137&type=3&sig=tJYDIuPIBUY&ct=0&urls=185.226.55.96%3B95.163.35.118&clientType=0&zs=43&id=2428863318694"
+      "https://vd590.okcdn.ru/?expires=1796839314770&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.96&type=3&sig=yd4cZOn_7xk&ct=0&urls=95.163.35.118&clientType=0&zs=43&id=2428863318694&rjr=8"
     ]
   },
   {
@@ -1585,8 +1583,10 @@
     "URLS_OKRU": [
       "https://ok.ru/video/3920377678502"
     ],
-    "URL_DIRECTA": "",
-    "URLS_DIRECTAS": []
+    "URL_DIRECTA": "https://vd541.okcdn.ru/?expires=1796839316649&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.51&type=3&sig=54Pd4wvFLcs&ct=0&urls=176.112.172.35&clientType=0&zs=43&id=2438290606758&rjr=8",
+    "URLS_DIRECTAS": [
+      "https://vd541.okcdn.ru/?expires=1796839316649&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.51&type=3&sig=54Pd4wvFLcs&ct=0&urls=176.112.172.35&clientType=0&zs=43&id=2438290606758&rjr=8"
+    ]
   },
   {
     "CATEGORIA": "DISNEY_PIXAR",
@@ -1608,10 +1608,10 @@
       "https://ok.ru/video/2956790532774",
       "https://ok.ru/video/2956790532774"
     ],
-    "URL_DIRECTA": "https://vd715.okcdn.ru/?expires=1796780283259&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.31&type=3&sig=WucfSICwOUM&ct=0&urls=178.237.23.73&clientType=0&zs=43&id=1468564048550&rjr=8",
+    "URL_DIRECTA": "https://vd715.okcdn.ru/?expires=1796839324845&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.31&type=3&sig=G4xfXz-rOeE&ct=0&urls=185.226.55.110&clientType=0&zs=43&id=1468564048550&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd715.okcdn.ru/?expires=1796780283259&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.31&type=3&sig=WucfSICwOUM&ct=0&urls=178.237.23.73&clientType=0&zs=43&id=1468564048550&rjr=8",
-      "https://vd715.okcdn.ru/?expires=1796780285139&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.31&type=3&sig=EK0jf82wS98&ct=0&urls=185.226.55.110&clientType=0&zs=43&id=1468564048550&rjr=8"
+      "https://vd715.okcdn.ru/?expires=1796839324845&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.31&type=3&sig=G4xfXz-rOeE&ct=0&urls=185.226.55.110&clientType=0&zs=43&id=1468564048550&rjr=8",
+      "https://vd715.okcdn.ru/?expires=1796839326796&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.31&type=3&sig=vn08iOPwXwU&ct=0&urls=178.237.23.73&clientType=0&zs=43&id=1468564048550&rjr=8"
     ]
   },
   {
@@ -1633,10 +1633,8 @@
     "URLS_OKRU": [
       "https://ok.ru/video/2932094864038"
     ],
-    "URL_DIRECTA": "https://ok6-5.vkuser.net/?expires=1796780287137&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.132&type=3&sig=dTPMDnvOURQ&ct=0&urls=185.180.203.96%3B95.163.35.2&clientType=0&zs=43&id=910645070493",
-    "URLS_DIRECTAS": [
-      "https://ok6-5.vkuser.net/?expires=1796780287137&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.132&type=3&sig=dTPMDnvOURQ&ct=0&urls=185.180.203.96%3B95.163.35.2&clientType=0&zs=43&id=910645070493"
-    ]
+    "URL_DIRECTA": "",
+    "URLS_DIRECTAS": []
   },
   {
     "CATEGORIA": "DISNEY_PIXAR",
@@ -1657,8 +1655,10 @@
     "URLS_OKRU": [
       "https://ok.ru/video/2932599818918"
     ],
-    "URL_DIRECTA": "",
-    "URLS_DIRECTAS": []
+    "URL_DIRECTA": "https://vd577.okcdn.ru/?expires=1796839332729&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.99&type=3&sig=0kyxUpjVoqE&ct=0&urls=185.180.203.61&clientType=0&zs=43&id=911914699421&rjr=8",
+    "URLS_DIRECTAS": [
+      "https://vd577.okcdn.ru/?expires=1796839332729&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.99&type=3&sig=0kyxUpjVoqE&ct=0&urls=185.180.203.61&clientType=0&zs=43&id=911914699421&rjr=8"
+    ]
   },
   {
     "CATEGORIA": "DISNEY_PIXAR",
@@ -1679,9 +1679,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/2889939487398"
     ],
-    "URL_DIRECTA": "https://vd289.okcdn.ru/?expires=1796780291186&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.64&type=3&sig=5-mM0hOHyUE&ct=0&urls=185.226.55.100&clientType=0&zs=43&id=1388460247718&rjr=8",
+    "URL_DIRECTA": "https://vd289.okcdn.ru/?expires=1796839334610&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.64&type=3&sig=ksmd8ddMAKw&ct=0&urls=185.226.55.100&clientType=0&zs=43&id=1388460247718&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd289.okcdn.ru/?expires=1796780291186&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.64&type=3&sig=5-mM0hOHyUE&ct=0&urls=185.226.55.100&clientType=0&zs=43&id=1388460247718&rjr=8"
+      "https://vd289.okcdn.ru/?expires=1796839334610&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.64&type=3&sig=ksmd8ddMAKw&ct=0&urls=185.226.55.100&clientType=0&zs=43&id=1388460247718&rjr=8"
     ]
   },
   {
@@ -1703,10 +1703,8 @@
     "URLS_OKRU": [
       "https://ok.ru/video/2890122136230"
     ],
-    "URL_DIRECTA": "https://vd709.okcdn.ru/?expires=1796780293186&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.25&type=3&sig=7l_dRSUbyuM&ct=0&urls=178.237.23.81&clientType=0&zs=43&id=1388793236134&rjr=8",
-    "URLS_DIRECTAS": [
-      "https://vd709.okcdn.ru/?expires=1796780293186&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.25&type=3&sig=7l_dRSUbyuM&ct=0&urls=178.237.23.81&clientType=0&zs=43&id=1388793236134&rjr=8"
-    ]
+    "URL_DIRECTA": "",
+    "URLS_DIRECTAS": []
   },
   {
     "CATEGORIA": "DISNEY_PIXAR",
@@ -1727,9 +1725,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/2759769197222"
     ],
-    "URL_DIRECTA": "https://vd330.okcdn.ru/?expires=1796780295132&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.77&type=4&sig=Wtm7LyGXtRk&ct=0&urls=95.163.35.28&clientType=0&zs=43&id=1234665802406&rjr=8",
+    "URL_DIRECTA": "https://vd330.okcdn.ru/?expires=1796839338807&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.77&type=4&sig=ioE4xRGDY6c&ct=0&urls=95.163.35.28&clientType=0&zs=43&id=1234665802406&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd330.okcdn.ru/?expires=1796780295132&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.77&type=4&sig=Wtm7LyGXtRk&ct=0&urls=95.163.35.28&clientType=0&zs=43&id=1234665802406&rjr=8"
+      "https://vd330.okcdn.ru/?expires=1796839338807&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.77&type=4&sig=ioE4xRGDY6c&ct=0&urls=95.163.35.28&clientType=0&zs=43&id=1234665802406&rjr=8"
     ]
   },
   {
@@ -1751,9 +1749,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/2763603249830"
     ],
-    "URL_DIRECTA": "https://vd335.okcdn.ru/?expires=1796780297026&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.82&type=3&sig=EQBwptE8vWc&ct=0&urls=95.163.35.29&clientType=0&zs=43&id=1238545205926&rjr=8",
+    "URL_DIRECTA": "https://vd335.okcdn.ru/?expires=1796839341097&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.82&type=3&sig=FR6LPRJi2Ok&ct=0&urls=95.163.35.29&clientType=0&zs=43&id=1238545205926&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd335.okcdn.ru/?expires=1796780297026&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.82&type=3&sig=EQBwptE8vWc&ct=0&urls=95.163.35.29&clientType=0&zs=43&id=1238545205926&rjr=8"
+      "https://vd335.okcdn.ru/?expires=1796839341097&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.82&type=3&sig=FR6LPRJi2Ok&ct=0&urls=95.163.35.29&clientType=0&zs=43&id=1238545205926&rjr=8"
     ]
   },
   {
@@ -1775,9 +1773,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/10313678064366"
     ],
-    "URL_DIRECTA": "https://ok6-6.vkuser.net/?expires=1796780306745&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.133&type=7&sig=wrS472eiiqk&ct=0&urls=95.163.35.20%3B176.112.172.13&clientType=0&zs=43&id=9221273160430",
+    "URL_DIRECTA": "https://ok6-6.vkuser.net/?expires=1796839352326&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.133&type=7&sig=YC5Url15uWQ&ct=0&urls=95.163.35.20%3B185.180.203.44&clientType=0&zs=43&id=9221273160430",
     "URLS_DIRECTAS": [
-      "https://ok6-6.vkuser.net/?expires=1796780306745&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.133&type=7&sig=wrS472eiiqk&ct=0&urls=95.163.35.20%3B176.112.172.13&clientType=0&zs=43&id=9221273160430"
+      "https://ok6-6.vkuser.net/?expires=1796839352326&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.133&type=7&sig=YC5Url15uWQ&ct=0&urls=95.163.35.20%3B185.180.203.44&clientType=0&zs=43&id=9221273160430"
     ]
   },
   {
@@ -1799,9 +1797,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/11905450511086"
     ],
-    "URL_DIRECTA": "https://ok6-14.vkuser.net/?expires=1796780308645&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.141&type=7&sig=8gxUwrwrK0E&ct=0&urls=95.163.35.14%3B185.226.55.47&clientType=0&zs=43&id=11243673553646",
+    "URL_DIRECTA": "https://ok6-14.vkuser.net/?expires=1796839354560&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.141&type=7&sig=XHuPGKW-ogI&ct=0&urls=95.163.35.14%3B185.226.55.47&clientType=0&zs=43&id=11243673553646",
     "URLS_DIRECTAS": [
-      "https://ok6-14.vkuser.net/?expires=1796780308645&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.141&type=7&sig=8gxUwrwrK0E&ct=0&urls=95.163.35.14%3B185.226.55.47&clientType=0&zs=43&id=11243673553646"
+      "https://ok6-14.vkuser.net/?expires=1796839354560&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.141&type=7&sig=XHuPGKW-ogI&ct=0&urls=95.163.35.14%3B185.226.55.47&clientType=0&zs=43&id=11243673553646"
     ]
   },
   {
@@ -1823,9 +1821,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/10053656054510"
     ],
-    "URL_DIRECTA": "https://ok6-14.vkuser.net/?expires=1796780310720&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.141&type=7&sig=EkqHCW7oUY8&ct=0&urls=185.180.203.27%3B95.163.35.42&clientType=0&zs=43&id=8855271770862",
+    "URL_DIRECTA": "https://ok6-14.vkuser.net/?expires=1796839359525&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.141&type=7&sig=vtdI8-rohyw&ct=0&urls=185.180.203.27%3B95.163.35.42&clientType=0&zs=43&id=8855271770862",
     "URLS_DIRECTAS": [
-      "https://ok6-14.vkuser.net/?expires=1796780310720&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.141&type=7&sig=EkqHCW7oUY8&ct=0&urls=185.180.203.27%3B95.163.35.42&clientType=0&zs=43&id=8855271770862"
+      "https://ok6-14.vkuser.net/?expires=1796839359525&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.141&type=7&sig=vtdI8-rohyw&ct=0&urls=185.180.203.27%3B95.163.35.42&clientType=0&zs=43&id=8855271770862"
     ]
   },
   {
@@ -1847,9 +1845,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/7401081997956"
     ],
-    "URL_DIRECTA": "https://vd525.okcdn.ru/?expires=1796780312586&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.35&type=5&sig=2uvMltJsPUk&ct=0&urls=185.180.203.31&clientType=0&zs=43&id=6034789042836&rjr=8",
+    "URL_DIRECTA": "https://vd525.okcdn.ru/?expires=1796839364601&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.35&type=5&sig=nKeimjdJ7-E&ct=0&urls=95.163.35.118&clientType=0&zs=43&id=6034789042836&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd525.okcdn.ru/?expires=1796780312586&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.35&type=5&sig=2uvMltJsPUk&ct=0&urls=185.180.203.31&clientType=0&zs=43&id=6034789042836&rjr=8"
+      "https://vd525.okcdn.ru/?expires=1796839364601&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.35&type=5&sig=nKeimjdJ7-E&ct=0&urls=95.163.35.118&clientType=0&zs=43&id=6034789042836&rjr=8"
     ]
   },
   {
@@ -1871,9 +1869,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/11478939798254"
     ],
-    "URL_DIRECTA": "https://ok6-10.vkuser.net/?expires=1796780314640&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.137&type=7&sig=6opfqFPUJdA&ct=0&urls=176.112.172.20%3B95.163.35.108&clientType=0&zs=43&id=10718720494318",
+    "URL_DIRECTA": "https://ok6-10.vkuser.net/?expires=1796839368859&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.137&type=7&sig=gTLbWUqwowM&ct=0&urls=176.112.172.20%3B95.163.35.108&clientType=0&zs=43&id=10718720494318",
     "URLS_DIRECTAS": [
-      "https://ok6-10.vkuser.net/?expires=1796780314640&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.137&type=7&sig=6opfqFPUJdA&ct=0&urls=176.112.172.20%3B95.163.35.108&clientType=0&zs=43&id=10718720494318"
+      "https://ok6-10.vkuser.net/?expires=1796839368859&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.137&type=7&sig=gTLbWUqwowM&ct=0&urls=176.112.172.20%3B95.163.35.108&clientType=0&zs=43&id=10718720494318"
     ]
   },
   {
@@ -1895,9 +1893,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/12382361422574"
     ],
-    "URL_DIRECTA": "https://ok6-4.vkuser.net/?expires=1796780316737&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.131&type=7&sig=ju3jYzXyn5Q&ct=0&urls=185.180.203.122%3B95.163.35.83&clientType=0&zs=43&id=11845984258798",
+    "URL_DIRECTA": "https://ok6-4.vkuser.net/?expires=1796839372269&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.131&type=7&sig=FG_jgBsP-LY&ct=0&urls=185.180.203.122%3B95.163.35.83&clientType=0&zs=43&id=11845984258798",
     "URLS_DIRECTAS": [
-      "https://ok6-4.vkuser.net/?expires=1796780316737&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.131&type=7&sig=ju3jYzXyn5Q&ct=0&urls=185.180.203.122%3B95.163.35.83&clientType=0&zs=43&id=11845984258798"
+      "https://ok6-4.vkuser.net/?expires=1796839372269&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.131&type=7&sig=FG_jgBsP-LY&ct=0&urls=185.180.203.122%3B95.163.35.83&clientType=0&zs=43&id=11845984258798"
     ]
   },
   {
@@ -1919,9 +1917,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/2590929324621"
     ],
-    "URL_DIRECTA": "https://vd287.okcdn.ru/?expires=1796780318665&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.62&type=3&subId=1043200019021&sig=NLREGRSbaEI&ct=0&urls=185.226.55.110&clientType=0&zs=43&id=1043200019021&rjr=8",
+    "URL_DIRECTA": "https://vd287.okcdn.ru/?expires=1796839377380&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.62&type=3&subId=1043200019021&sig=DtNQM6gmNqM&ct=0&urls=185.226.55.110&clientType=0&zs=43&id=1043200019021&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd287.okcdn.ru/?expires=1796780318665&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.62&type=3&subId=1043200019021&sig=NLREGRSbaEI&ct=0&urls=185.226.55.110&clientType=0&zs=43&id=1043200019021&rjr=8"
+      "https://vd287.okcdn.ru/?expires=1796839377380&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.62&type=3&subId=1043200019021&sig=DtNQM6gmNqM&ct=0&urls=185.226.55.110&clientType=0&zs=43&id=1043200019021&rjr=8"
     ]
   },
   {
@@ -1943,9 +1941,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/9452577952165"
     ],
-    "URL_DIRECTA": "https://vd401.okcdn.ru/?expires=1796780320450&srcIp=48.217.59.107&pr=40&srcAg=CHROME&rjz=43&ms=176.112.172.120&type=5&sig=V7MyNmdZoY0&ct=0&urls=185.180.203.45&clientType=0&zs=43&id=8416767511142&rjr=8",
+    "URL_DIRECTA": "https://vd401.okcdn.ru/?expires=1796839380009&srcIp=132.196.83.45&pr=40&srcAg=CHROME&rjz=43&ms=176.112.172.120&type=5&sig=vWdf6zbBGsk&ct=0&urls=95.163.35.114&clientType=0&zs=43&id=8416767511142&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd401.okcdn.ru/?expires=1796780320450&srcIp=48.217.59.107&pr=40&srcAg=CHROME&rjz=43&ms=176.112.172.120&type=5&sig=V7MyNmdZoY0&ct=0&urls=185.180.203.45&clientType=0&zs=43&id=8416767511142&rjr=8"
+      "https://vd401.okcdn.ru/?expires=1796839380009&srcIp=132.196.83.45&pr=40&srcAg=CHROME&rjz=43&ms=176.112.172.120&type=5&sig=vWdf6zbBGsk&ct=0&urls=95.163.35.114&clientType=0&zs=43&id=8416767511142&rjr=8"
     ]
   },
   {
@@ -1967,10 +1965,8 @@
     "URLS_OKRU": [
       "https://ok.ru/video/2602656336461"
     ],
-    "URL_DIRECTA": "https://vd708.okcdn.ru/?expires=1796780322415&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.24&type=4&sig=lpTw_I8r_h0&ct=0&urls=178.237.29.129&clientType=0&zs=43&id=1050388204109&rjr=8",
-    "URLS_DIRECTAS": [
-      "https://vd708.okcdn.ru/?expires=1796780322415&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.24&type=4&sig=lpTw_I8r_h0&ct=0&urls=178.237.29.129&clientType=0&zs=43&id=1050388204109&rjr=8"
-    ]
+    "URL_DIRECTA": "",
+    "URLS_DIRECTAS": []
   },
   {
     "CATEGORIA": "DISNEY_PIXAR",
@@ -1991,10 +1987,8 @@
     "URLS_OKRU": [
       "https://ok.ru/video/6493394700982"
     ],
-    "URL_DIRECTA": "https://vd563.okcdn.ru/?expires=1796780324419&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.75&type=3&sig=RWxizL0atsE&ct=0&urls=185.180.203.124&clientType=0&zs=43&id=4680858864310&rjr=8",
-    "URLS_DIRECTAS": [
-      "https://vd563.okcdn.ru/?expires=1796780324419&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.75&type=3&sig=RWxizL0atsE&ct=0&urls=185.180.203.124&clientType=0&zs=43&id=4680858864310&rjr=8"
-    ]
+    "URL_DIRECTA": "",
+    "URLS_DIRECTAS": []
   },
   {
     "CATEGORIA": "DISNEY_PIXAR",
@@ -2015,9 +2009,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/3457312295606"
     ],
-    "URL_DIRECTA": "https://vd234.okcdn.ru/?expires=1796780326645&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.64&type=4&sig=1-nQAat5k8c&ct=0&urls=178.237.23.55&clientType=0&zs=43&id=1275912653494&rjr=8",
+    "URL_DIRECTA": "https://vd234.okcdn.ru/?expires=1796839386362&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.64&type=4&sig=A4Vu-h426RE&ct=0&urls=176.112.172.50&clientType=0&zs=43&id=1275912653494&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd234.okcdn.ru/?expires=1796780326645&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.64&type=4&sig=1-nQAat5k8c&ct=0&urls=178.237.23.55&clientType=0&zs=43&id=1275912653494&rjr=8"
+      "https://vd234.okcdn.ru/?expires=1796839386362&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.64&type=4&sig=A4Vu-h426RE&ct=0&urls=176.112.172.50&clientType=0&zs=43&id=1275912653494&rjr=8"
     ]
   },
   {
@@ -2039,9 +2033,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/2634218277522"
     ],
-    "URL_DIRECTA": "https://vd401.okcdn.ru/?expires=1796780328727&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.120&type=3&sig=BEHRQt1jCYQ&ct=0&urls=185.180.203.51&clientType=0&zs=43&id=1202805475986&rjr=8",
+    "URL_DIRECTA": "https://vd401.okcdn.ru/?expires=1796839393438&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.120&type=3&sig=vpL5PrwCGxI&ct=0&urls=185.180.203.51&clientType=0&zs=43&id=1202805475986&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd401.okcdn.ru/?expires=1796780328727&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.120&type=3&sig=BEHRQt1jCYQ&ct=0&urls=185.180.203.51&clientType=0&zs=43&id=1202805475986&rjr=8"
+      "https://vd401.okcdn.ru/?expires=1796839393438&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.120&type=3&sig=vpL5PrwCGxI&ct=0&urls=185.180.203.51&clientType=0&zs=43&id=1202805475986&rjr=8"
     ]
   },
   {
@@ -2063,9 +2057,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/4527967242841"
     ],
-    "URL_DIRECTA": "https://vd565.okcdn.ru/?expires=1796780330763&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.77&type=3&sig=77Dx8bm-twE&ct=0&urls=185.226.55.113&clientType=0&zs=43&id=3297137986137&rjr=8",
+    "URL_DIRECTA": "https://vd565.okcdn.ru/?expires=1796839396196&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.77&type=3&sig=yLk9AkoS1Gc&ct=0&urls=185.226.55.113&clientType=0&zs=43&id=3297137986137&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd565.okcdn.ru/?expires=1796780330763&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.77&type=3&sig=77Dx8bm-twE&ct=0&urls=185.226.55.113&clientType=0&zs=43&id=3297137986137&rjr=8"
+      "https://vd565.okcdn.ru/?expires=1796839396196&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.77&type=3&sig=yLk9AkoS1Gc&ct=0&urls=185.226.55.113&clientType=0&zs=43&id=3297137986137&rjr=8"
     ]
   },
   {
@@ -2109,9 +2103,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/3721206499929"
     ],
-    "URL_DIRECTA": "https://vd542.okcdn.ru/?expires=1796780334663&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.52&type=3&sig=c7ZQkGnbgAw&ct=0&urls=176.112.172.53&clientType=0&zs=43&id=2375832308313&rjr=8",
+    "URL_DIRECTA": "https://vd542.okcdn.ru/?expires=1796839406268&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.52&type=3&sig=Z3LW4-5_9HM&ct=0&urls=176.112.172.53&clientType=0&zs=43&id=2375832308313&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd542.okcdn.ru/?expires=1796780334663&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.52&type=3&sig=c7ZQkGnbgAw&ct=0&urls=176.112.172.53&clientType=0&zs=43&id=2375832308313&rjr=8"
+      "https://vd542.okcdn.ru/?expires=1796839406268&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.52&type=3&sig=Z3LW4-5_9HM&ct=0&urls=176.112.172.53&clientType=0&zs=43&id=2375832308313&rjr=8"
     ]
   },
   {
@@ -2133,9 +2127,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/6658325351071"
     ],
-    "URL_DIRECTA": "https://ok6-4.vkuser.net/?expires=1796780336752&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.131&type=3&sig=ZBIMEp4UNko&ct=0&urls=185.180.203.77%3B95.163.35.38&clientType=0&zs=43&id=10622999661215",
+    "URL_DIRECTA": "https://ok6-4.vkuser.net/?expires=1796839410592&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.131&type=3&sig=bi0_-8JhoyM&ct=0&urls=185.180.203.77%3B95.163.35.38&clientType=0&zs=43&id=10622999661215",
     "URLS_DIRECTAS": [
-      "https://ok6-4.vkuser.net/?expires=1796780336752&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.131&type=3&sig=ZBIMEp4UNko&ct=0&urls=185.180.203.77%3B95.163.35.38&clientType=0&zs=43&id=10622999661215"
+      "https://ok6-4.vkuser.net/?expires=1796839410592&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.131&type=3&sig=bi0_-8JhoyM&ct=0&urls=185.180.203.77%3B95.163.35.38&clientType=0&zs=43&id=10622999661215"
     ]
   },
   {
@@ -2157,8 +2151,10 @@
     "URLS_OKRU": [
       "https://ok.ru/video/3852187667021"
     ],
-    "URL_DIRECTA": "",
-    "URLS_DIRECTAS": []
+    "URL_DIRECTA": "https://vd453.okcdn.ru/?expires=1796839412515&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.106&type=3&sig=BbJwAZnRQNA&ct=0&urls=95.163.35.35&clientType=0&zs=43&id=2141244688973&rjr=8",
+    "URLS_DIRECTAS": [
+      "https://vd453.okcdn.ru/?expires=1796839412515&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.106&type=3&sig=BbJwAZnRQNA&ct=0&urls=95.163.35.35&clientType=0&zs=43&id=2141244688973&rjr=8"
+    ]
   },
   {
     "CATEGORIA": "DISNEY_PIXAR",
@@ -2179,9 +2175,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/3336459782737"
     ],
-    "URL_DIRECTA": "https://ok6-11.vkuser.net/?expires=1796780340462&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.138&type=4&sig=AoDdv6UwQW0&ct=0&urls=95.163.35.38%3B176.112.172.40&clientType=0&zs=43&id=1468642691665",
+    "URL_DIRECTA": "https://vd205.okcdn.ru/?expires=1796839415595&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.38&type=4&sig=eDD15Iy81-M&ct=0&urls=95.163.35.24&clientType=0&zs=43&id=1468642691665&rjr=8",
     "URLS_DIRECTAS": [
-      "https://ok6-11.vkuser.net/?expires=1796780340462&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.138&type=4&sig=AoDdv6UwQW0&ct=0&urls=95.163.35.38%3B176.112.172.40&clientType=0&zs=43&id=1468642691665"
+      "https://vd205.okcdn.ru/?expires=1796839415595&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.38&type=4&sig=eDD15Iy81-M&ct=0&urls=95.163.35.24&clientType=0&zs=43&id=1468642691665&rjr=8"
     ]
   },
   {
@@ -2203,9 +2199,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/4519400180374"
     ],
-    "URL_DIRECTA": "https://vd681.okcdn.ru/?expires=1796780342379&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.32&type=3&sig=bq2icnxcNVM&ct=0&urls=185.226.55.51&clientType=0&zs=43&id=4681836202646&rjr=8",
+    "URL_DIRECTA": "https://vd681.okcdn.ru/?expires=1796839418343&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.32&type=3&sig=ld2YivX-uhI&ct=0&urls=185.226.55.51&clientType=0&zs=43&id=4681836202646&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd681.okcdn.ru/?expires=1796780342379&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.32&type=3&sig=bq2icnxcNVM&ct=0&urls=185.226.55.51&clientType=0&zs=43&id=4681836202646&rjr=8"
+      "https://vd681.okcdn.ru/?expires=1796839418343&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.32&type=3&sig=ld2YivX-uhI&ct=0&urls=185.226.55.51&clientType=0&zs=43&id=4681836202646&rjr=8"
     ]
   },
   {
@@ -2227,9 +2223,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/10709688191553"
     ],
-    "URL_DIRECTA": "https://vd751.okcdn.ru/?expires=1796780344739&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.28&type=1&sig=otDFQhBzTus&ct=0&urls=185.226.55.48&clientType=0&zs=43&id=9897489730113&rjr=8",
+    "URL_DIRECTA": "https://vd538.okcdn.ru/?expires=1796839421054&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.48&type=1&sig=LOPMzTM23iQ&ct=0&urls=95.163.35.28&clientType=0&zs=43&id=9897489730113&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd751.okcdn.ru/?expires=1796780344739&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.28&type=1&sig=otDFQhBzTus&ct=0&urls=185.226.55.48&clientType=0&zs=43&id=9897489730113&rjr=8"
+      "https://vd538.okcdn.ru/?expires=1796839421054&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.48&type=1&sig=LOPMzTM23iQ&ct=0&urls=95.163.35.28&clientType=0&zs=43&id=9897489730113&rjr=8"
     ]
   },
   {
@@ -2251,8 +2247,10 @@
     "URLS_OKRU": [
       "https://ok.ru/video/10025694333678"
     ],
-    "URL_DIRECTA": "",
-    "URLS_DIRECTAS": []
+    "URL_DIRECTA": "https://vd572.okcdn.ru/?expires=1796839425131&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.84&type=3&sig=pQTN_9Xg6PA&ct=0&urls=95.163.35.32&clientType=0&zs=43&id=8816944220910&rjr=8",
+    "URLS_DIRECTAS": [
+      "https://vd572.okcdn.ru/?expires=1796839425131&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.84&type=3&sig=pQTN_9Xg6PA&ct=0&urls=95.163.35.32&clientType=0&zs=43&id=8816944220910&rjr=8"
+    ]
   },
   {
     "CATEGORIA": "DISNEY_PIXAR",
@@ -2273,10 +2271,8 @@
     "URLS_OKRU": [
       "https://ok.ru/video/4392572947081"
     ],
-    "URL_DIRECTA": "https://vd375.okcdn.ru/?expires=1796780348972&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.88&type=4&sig=7C3Pe1kLRqo&ct=0&urls=178.237.23.37&clientType=0&zs=43&id=3338780478089&rjr=8",
-    "URLS_DIRECTAS": [
-      "https://vd375.okcdn.ru/?expires=1796780348972&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.88&type=4&sig=7C3Pe1kLRqo&ct=0&urls=178.237.23.37&clientType=0&zs=43&id=3338780478089&rjr=8"
-    ]
+    "URL_DIRECTA": "",
+    "URLS_DIRECTAS": []
   },
   {
     "CATEGORIA": "DISNEY_PIXAR",
@@ -2297,10 +2293,8 @@
     "URLS_OKRU": [
       "https://ok.ru/video/4366992214665"
     ],
-    "URL_DIRECTA": "https://vd598.okcdn.ru/?expires=1796780351299&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=178.237.29.193&type=4&sig=s651ycQq750&ct=0&urls=95.163.35.93&clientType=0&zs=43&id=3308998232713&rjr=8",
-    "URLS_DIRECTAS": [
-      "https://vd598.okcdn.ru/?expires=1796780351299&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=178.237.29.193&type=4&sig=s651ycQq750&ct=0&urls=95.163.35.93&clientType=0&zs=43&id=3308998232713&rjr=8"
-    ]
+    "URL_DIRECTA": "",
+    "URLS_DIRECTAS": []
   },
   {
     "CATEGORIA": "DISNEY_PIXAR",
@@ -2321,10 +2315,8 @@
     "URLS_OKRU": [
       "https://ok.ru/video/4386062797449"
     ],
-    "URL_DIRECTA": "https://vd366.okcdn.ru/?expires=1796780353151&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.92&type=4&sig=K7oKeJJLyZY&ct=0&urls=95.163.35.4&clientType=0&zs=43&id=3329966606985&rjr=8&scl=5",
-    "URLS_DIRECTAS": [
-      "https://vd366.okcdn.ru/?expires=1796780353151&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.92&type=4&sig=K7oKeJJLyZY&ct=0&urls=95.163.35.4&clientType=0&zs=43&id=3329966606985&rjr=8&scl=5"
-    ]
+    "URL_DIRECTA": "",
+    "URLS_DIRECTAS": []
   },
   {
     "CATEGORIA": "DISNEY_PIXAR",
@@ -2345,9 +2337,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/4391069354633"
     ],
-    "URL_DIRECTA": "https://vd364.okcdn.ru/?expires=1796780355192&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.90&type=4&sig=rptvCHf2R-E&ct=0&urls=185.226.55.65&clientType=0&zs=43&id=3336477280905&rjr=8&scl=5",
+    "URL_DIRECTA": "https://vd364.okcdn.ru/?expires=1796839434870&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.90&type=4&sig=_FjNy8zkqwU&ct=0&urls=185.226.55.65&clientType=0&zs=43&id=3336477280905&rjr=8&scl=5",
     "URLS_DIRECTAS": [
-      "https://vd364.okcdn.ru/?expires=1796780355192&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.90&type=4&sig=rptvCHf2R-E&ct=0&urls=185.226.55.65&clientType=0&zs=43&id=3336477280905&rjr=8&scl=5"
+      "https://vd364.okcdn.ru/?expires=1796839434870&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.90&type=4&sig=_FjNy8zkqwU&ct=0&urls=185.226.55.65&clientType=0&zs=43&id=3336477280905&rjr=8&scl=5"
     ]
   },
   {
@@ -2369,9 +2361,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/7176715438759"
     ],
-    "URL_DIRECTA": "https://vd292.okcdn.ru/?expires=1796780357884&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.67&type=4&sig=djKcgB6SP2E&ct=0&urls=185.180.203.98&clientType=0&zs=43&id=5707224386215&rjr=8",
+    "URL_DIRECTA": "https://vd345.okcdn.ru/?expires=1796839437612&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.98&type=4&sig=ypm-RDFtE8A&ct=0&urls=176.112.172.67&clientType=0&zs=43&id=5707224386215&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd292.okcdn.ru/?expires=1796780357884&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.67&type=4&sig=djKcgB6SP2E&ct=0&urls=185.180.203.98&clientType=0&zs=43&id=5707224386215&rjr=8"
+      "https://vd345.okcdn.ru/?expires=1796839437612&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.98&type=4&sig=ypm-RDFtE8A&ct=0&urls=176.112.172.67&clientType=0&zs=43&id=5707224386215&rjr=8"
     ]
   },
   {
@@ -2415,9 +2407,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/1379845868093"
     ],
-    "URL_DIRECTA": "https://vd613.okcdn.ru/?expires=1796780361276&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.122&type=3&sig=E-kuIV1L-us&ct=0&urls=185.180.203.16&clientType=0&zs=43&id=672077974077&rjr=8",
+    "URL_DIRECTA": "https://vd613.okcdn.ru/?expires=1796839441251&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.122&type=3&sig=XrLDKUz1kt0&ct=0&urls=185.226.55.38&clientType=0&zs=43&id=672077974077&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd613.okcdn.ru/?expires=1796780361276&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.122&type=3&sig=E-kuIV1L-us&ct=0&urls=185.180.203.16&clientType=0&zs=43&id=672077974077&rjr=8"
+      "https://vd613.okcdn.ru/?expires=1796839441251&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.122&type=3&sig=XrLDKUz1kt0&ct=0&urls=185.226.55.38&clientType=0&zs=43&id=672077974077&rjr=8"
     ]
   },
   {
@@ -2439,9 +2431,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/1379846326845"
     ],
-    "URL_DIRECTA": "https://vd452.okcdn.ru/?expires=1796780363229&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.105&type=3&sig=7rR3GWhCS-w&ct=0&urls=95.163.35.110&clientType=0&zs=43&id=672080595517&rjr=8",
+    "URL_DIRECTA": "https://vd452.okcdn.ru/?expires=1796839443676&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.105&type=3&sig=j2pk7Dr3or8&ct=0&urls=95.163.35.110&clientType=0&zs=43&id=672080595517&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd452.okcdn.ru/?expires=1796780363229&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.105&type=3&sig=7rR3GWhCS-w&ct=0&urls=95.163.35.110&clientType=0&zs=43&id=672080595517&rjr=8"
+      "https://vd452.okcdn.ru/?expires=1796839443676&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.105&type=3&sig=j2pk7Dr3or8&ct=0&urls=95.163.35.110&clientType=0&zs=43&id=672080595517&rjr=8"
     ]
   },
   {
@@ -2463,9 +2455,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/1379846392381"
     ],
-    "URL_DIRECTA": "https://vd402.okcdn.ru/?expires=1796780365895&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.122&type=3&sig=g2tN1SHwm4s&ct=0&urls=95.163.35.36&clientType=0&zs=43&id=672081840701&rjr=8",
+    "URL_DIRECTA": "https://vd759.okcdn.ru/?expires=1796839446381&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.36&type=3&sig=PMCeDrrxgS0&ct=0&urls=176.112.172.122&clientType=0&zs=43&id=672081840701&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd402.okcdn.ru/?expires=1796780365895&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.122&type=3&sig=g2tN1SHwm4s&ct=0&urls=95.163.35.36&clientType=0&zs=43&id=672081840701&rjr=8"
+      "https://vd759.okcdn.ru/?expires=1796839446381&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.36&type=3&sig=PMCeDrrxgS0&ct=0&urls=176.112.172.122&clientType=0&zs=43&id=672081840701&rjr=8"
     ]
   },
   {
@@ -2487,10 +2479,8 @@
     "URLS_OKRU": [
       "https://ok.ru/video/1379846523453"
     ],
-    "URL_DIRECTA": "https://vd733.okcdn.ru/?expires=1796780367989&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.10&type=3&sig=Ao-urL6YuDc&ct=0&urls=185.226.55.14&clientType=0&zs=43&id=672083348029&rjr=8",
-    "URLS_DIRECTAS": [
-      "https://vd733.okcdn.ru/?expires=1796780367989&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.10&type=3&sig=Ao-urL6YuDc&ct=0&urls=185.226.55.14&clientType=0&zs=43&id=672083348029&rjr=8"
-    ]
+    "URL_DIRECTA": "",
+    "URLS_DIRECTAS": []
   },
   {
     "CATEGORIA": "DISNEY_PIXAR",
@@ -2511,9 +2501,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/1379846720061"
     ],
-    "URL_DIRECTA": "https://vd622.okcdn.ru/?expires=1796780369864&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.21&type=3&sig=Q-K6Jz0jGX4&ct=0&urls=95.163.35.37&clientType=0&zs=43&id=672084724285&rjr=8",
+    "URL_DIRECTA": "https://vd622.okcdn.ru/?expires=1796839451071&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.21&type=3&sig=Uv9fxOuCv44&ct=0&urls=95.163.35.37&clientType=0&zs=43&id=672084724285&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd622.okcdn.ru/?expires=1796780369864&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.21&type=3&sig=Q-K6Jz0jGX4&ct=0&urls=95.163.35.37&clientType=0&zs=43&id=672084724285&rjr=8"
+      "https://vd622.okcdn.ru/?expires=1796839451071&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.21&type=3&sig=Uv9fxOuCv44&ct=0&urls=95.163.35.37&clientType=0&zs=43&id=672084724285&rjr=8"
     ]
   },
   {
@@ -2535,8 +2525,10 @@
     "URLS_OKRU": [
       "https://ok.ru/video/1380944579133"
     ],
-    "URL_DIRECTA": "",
-    "URLS_DIRECTAS": []
+    "URL_DIRECTA": "https://vd633.okcdn.ru/?expires=1796839453429&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.30&type=3&sig=uOtXPkr3QqQ&ct=0&urls=176.112.172.5&clientType=0&zs=43&id=672536201789&rjr=8",
+    "URLS_DIRECTAS": [
+      "https://vd633.okcdn.ru/?expires=1796839453429&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.30&type=3&sig=uOtXPkr3QqQ&ct=0&urls=176.112.172.5&clientType=0&zs=43&id=672536201789&rjr=8"
+    ]
   },
   {
     "CATEGORIA": "DISNEY_PIXAR",
@@ -2557,9 +2549,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/16263253133889"
     ],
-    "URL_DIRECTA": "https://vd250.okcdn.ru/?expires=1796780388593&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.107&type=3&sig=5KQ7zVLl1Wo&ct=0&urls=185.226.55.107&clientType=0&zs=43&id=16488197458516&rjr=8",
+    "URL_DIRECTA": "https://vd250.okcdn.ru/?expires=1796839477288&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.107&type=3&sig=H5frP1ud9aE&ct=0&urls=185.226.55.107&clientType=0&zs=43&id=16488197458516&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd250.okcdn.ru/?expires=1796780388593&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.107&type=3&sig=5KQ7zVLl1Wo&ct=0&urls=185.226.55.107&clientType=0&zs=43&id=16488197458516&rjr=8"
+      "https://vd250.okcdn.ru/?expires=1796839477288&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.107&type=3&sig=H5frP1ud9aE&ct=0&urls=185.226.55.107&clientType=0&zs=43&id=16488197458516&rjr=8"
     ]
   },
   {
@@ -2581,8 +2573,10 @@
     "URLS_OKRU": [
       "https://ok.ru/video/8510816979551"
     ],
-    "URL_DIRECTA": "",
-    "URLS_DIRECTAS": []
+    "URL_DIRECTA": "https://ok6-11.vkuser.net/?expires=1796839479588&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.138&type=3&sig=1Gpyv_xozbw&ct=0&urls=176.112.172.26%3B95.163.35.44&clientType=0&zs=43&id=8300312267359",
+    "URLS_DIRECTAS": [
+      "https://ok6-11.vkuser.net/?expires=1796839479588&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.138&type=3&sig=1Gpyv_xozbw&ct=0&urls=176.112.172.26%3B95.163.35.44&clientType=0&zs=43&id=8300312267359"
+    ]
   },
   {
     "CATEGORIA": "DISNEY_PIXAR",
@@ -2603,8 +2597,10 @@
     "URLS_OKRU": [
       "https://ok.ru/video/2558241213071"
     ],
-    "URL_DIRECTA": "",
-    "URLS_DIRECTAS": []
+    "URL_DIRECTA": "https://vd377.okcdn.ru/?expires=1796839485000&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.82&type=4&sig=-7kFdQdJri8&ct=0&urls=178.237.23.52&clientType=0&zs=43&id=1211599096463&rjr=8",
+    "URLS_DIRECTAS": [
+      "https://vd377.okcdn.ru/?expires=1796839485000&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.82&type=4&sig=-7kFdQdJri8&ct=0&urls=178.237.23.52&clientType=0&zs=43&id=1211599096463&rjr=8"
+    ]
   },
   {
     "CATEGORIA": "DISNEY_PIXAR",
@@ -2625,8 +2621,10 @@
     "URLS_OKRU": [
       "https://ok.ru/video/6920146193063"
     ],
-    "URL_DIRECTA": "",
-    "URLS_DIRECTAS": []
+    "URL_DIRECTA": "https://vd700.okcdn.ru/?expires=1796839487830&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.16&type=3&sig=bqEqO-OXfiM&ct=0&urls=185.180.203.125&clientType=0&zs=43&id=11185651059367&rjr=8",
+    "URLS_DIRECTAS": [
+      "https://vd700.okcdn.ru/?expires=1796839487830&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.16&type=3&sig=bqEqO-OXfiM&ct=0&urls=185.180.203.125&clientType=0&zs=43&id=11185651059367&rjr=8"
+    ]
   },
   {
     "CATEGORIA": "DISNEY_PIXAR",
@@ -2647,9 +2645,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/78820739715"
     ],
-    "URL_DIRECTA": "https://vd653.okcdn.ru/?expires=1796780395077&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.4&type=3&sig=_Pme1G7YLMI&ct=0&urls=178.237.29.131&clientType=0&zs=43&id=109598083715&rjr=8",
+    "URL_DIRECTA": "https://vd653.okcdn.ru/?expires=1796839490062&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.4&type=3&sig=P7Zw1Rc_hfs&ct=0&urls=185.226.55.37&clientType=0&zs=43&id=109598083715&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd653.okcdn.ru/?expires=1796780395077&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.4&type=3&sig=_Pme1G7YLMI&ct=0&urls=178.237.29.131&clientType=0&zs=43&id=109598083715&rjr=8"
+      "https://vd653.okcdn.ru/?expires=1796839490062&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.4&type=3&sig=P7Zw1Rc_hfs&ct=0&urls=185.226.55.37&clientType=0&zs=43&id=109598083715&rjr=8"
     ]
   },
   {
@@ -2671,9 +2669,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/7368868825695"
     ],
-    "URL_DIRECTA": "https://vd469.okcdn.ru/?expires=1796780397056&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.104&type=5&subId=7061856848479&sig=dv_9AZgIPdo&ct=0&urls=95.163.35.25&clientType=0&zs=43&id=7061856848479&rjr=8",
+    "URL_DIRECTA": "https://vd469.okcdn.ru/?expires=1796839492448&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.104&type=5&subId=7061856848479&sig=1h3iXbBK_1Q&ct=0&urls=95.163.35.25&clientType=0&zs=43&id=7061856848479&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd469.okcdn.ru/?expires=1796780397056&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.104&type=5&subId=7061856848479&sig=dv_9AZgIPdo&ct=0&urls=95.163.35.25&clientType=0&zs=43&id=7061856848479&rjr=8"
+      "https://vd469.okcdn.ru/?expires=1796839492448&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.104&type=5&subId=7061856848479&sig=1h3iXbBK_1Q&ct=0&urls=95.163.35.25&clientType=0&zs=43&id=7061856848479&rjr=8"
     ]
   },
   {
@@ -2695,9 +2693,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/10988516936430"
     ],
-    "URL_DIRECTA": "https://ok6-5.vkuser.net/?expires=1796780400676&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.132&type=7&sig=caPUZbqPQTQ&ct=0&urls=176.112.172.97%3B185.226.55.49&clientType=0&zs=43&id=10098589764334",
+    "URL_DIRECTA": "https://ok6-5.vkuser.net/?expires=1796839497875&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.132&type=7&sig=Io4RJaIg1CI&ct=0&urls=176.112.172.97%3B95.163.35.85&clientType=0&zs=43&id=10098589764334",
     "URLS_DIRECTAS": [
-      "https://ok6-5.vkuser.net/?expires=1796780400676&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.132&type=7&sig=caPUZbqPQTQ&ct=0&urls=176.112.172.97%3B185.226.55.49&clientType=0&zs=43&id=10098589764334"
+      "https://ok6-5.vkuser.net/?expires=1796839497875&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.132&type=7&sig=Io4RJaIg1CI&ct=0&urls=176.112.172.97%3B95.163.35.85&clientType=0&zs=43&id=10098589764334"
     ]
   },
   {
@@ -2719,10 +2717,8 @@
     "URLS_OKRU": [
       "https://ok.ru/video/7481434245764"
     ],
-    "URL_DIRECTA": "https://vd703.okcdn.ru/?expires=1796780402727&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.19&type=1&sig=iH4wb7Ms3ws&ct=0&urls=185.180.203.40&clientType=0&zs=43&id=6771002182276&rjr=8",
-    "URLS_DIRECTAS": [
-      "https://vd703.okcdn.ru/?expires=1796780402727&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.19&type=1&sig=iH4wb7Ms3ws&ct=0&urls=185.180.203.40&clientType=0&zs=43&id=6771002182276&rjr=8"
-    ]
+    "URL_DIRECTA": "",
+    "URLS_DIRECTAS": []
   },
   {
     "CATEGORIA": "DISNEY_PIXAR",
@@ -2743,9 +2739,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/8149976681092"
     ],
-    "URL_DIRECTA": "https://vd203.okcdn.ru/?expires=1796780404686&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.45&type=3&sig=XNbefB7nFhU&ct=0&urls=185.226.55.102&clientType=0&zs=43&id=7182212139652&rjr=8",
+    "URL_DIRECTA": "https://vd203.okcdn.ru/?expires=1796839501857&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.45&type=3&sig=JjMJw7SNQ8c&ct=0&urls=178.237.23.104&clientType=0&zs=43&id=7182212139652&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd203.okcdn.ru/?expires=1796780404686&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.45&type=3&sig=XNbefB7nFhU&ct=0&urls=185.226.55.102&clientType=0&zs=43&id=7182212139652&rjr=8"
+      "https://vd203.okcdn.ru/?expires=1796839501857&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.45&type=3&sig=JjMJw7SNQ8c&ct=0&urls=178.237.23.104&clientType=0&zs=43&id=7182212139652&rjr=8"
     ]
   },
   {
@@ -2767,9 +2763,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/7575386131076"
     ],
-    "URL_DIRECTA": "https://vd274.okcdn.ru/?expires=1796780412868&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.54&type=2&sig=26kZ0uZT9JY&ct=0&urls=185.226.55.47&clientType=0&zs=43&id=6925417712260&rjr=8",
+    "URL_DIRECTA": "https://vd274.okcdn.ru/?expires=1796839514328&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.54&type=2&sig=YGuYLUF50Fo&ct=0&urls=185.226.55.47&clientType=0&zs=43&id=6925417712260&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd274.okcdn.ru/?expires=1796780412868&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.54&type=2&sig=26kZ0uZT9JY&ct=0&urls=185.226.55.47&clientType=0&zs=43&id=6925417712260&rjr=8"
+      "https://vd274.okcdn.ru/?expires=1796839514328&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.54&type=2&sig=YGuYLUF50Fo&ct=0&urls=185.226.55.47&clientType=0&zs=43&id=6925417712260&rjr=8"
     ]
   },
   {
@@ -2791,10 +2787,8 @@
     "URLS_OKRU": [
       "https://ok.ru/video/7570451139204"
     ],
-    "URL_DIRECTA": "https://vd680.okcdn.ru/?expires=1796780414542&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.31&type=4&sig=UbnECJYUb-g&ct=0&urls=185.180.203.27&clientType=0&zs=43&id=6918565792388&rjr=8",
-    "URLS_DIRECTAS": [
-      "https://vd680.okcdn.ru/?expires=1796780414542&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.31&type=4&sig=UbnECJYUb-g&ct=0&urls=185.180.203.27&clientType=0&zs=43&id=6918565792388&rjr=8"
-    ]
+    "URL_DIRECTA": "",
+    "URLS_DIRECTAS": []
   },
   {
     "CATEGORIA": "DISNEY_PIXAR",
@@ -2815,9 +2809,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/7482563365508"
     ],
-    "URL_DIRECTA": "https://vd533.okcdn.ru/?expires=1796780416446&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.43&type=5&sig=2L5c91yW2p8&ct=0&urls=185.180.203.44&clientType=0&zs=43&id=6772853246596&rjr=8",
+    "URL_DIRECTA": "https://vd647.okcdn.ru/?expires=1796839519597&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.44&type=5&sig=lqEpNVgvEd8&ct=0&urls=185.226.55.43&clientType=0&zs=43&id=6772853246596&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd533.okcdn.ru/?expires=1796780416446&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.43&type=5&sig=2L5c91yW2p8&ct=0&urls=185.180.203.44&clientType=0&zs=43&id=6772853246596&rjr=8"
+      "https://vd647.okcdn.ru/?expires=1796839519597&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.44&type=5&sig=lqEpNVgvEd8&ct=0&urls=185.226.55.43&clientType=0&zs=43&id=6772853246596&rjr=8"
     ]
   },
   {
@@ -2839,9 +2833,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/7478314994308"
     ],
-    "URL_DIRECTA": "https://vd430.okcdn.ru/?expires=1796780418189&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.50&type=2&sig=-FAql211pzk&ct=0&urls=95.163.35.20&clientType=0&zs=43&id=6765919931012&rjr=8",
+    "URL_DIRECTA": "https://vd743.okcdn.ru/?expires=1796839522253&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.20&type=2&sig=xzytTx_zzr0&ct=0&urls=178.237.23.50&clientType=0&zs=43&id=6765919931012&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd430.okcdn.ru/?expires=1796780418189&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.50&type=2&sig=-FAql211pzk&ct=0&urls=95.163.35.20&clientType=0&zs=43&id=6765919931012&rjr=8"
+      "https://vd743.okcdn.ru/?expires=1796839522253&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.20&type=2&sig=xzytTx_zzr0&ct=0&urls=178.237.23.50&clientType=0&zs=43&id=6765919931012&rjr=8"
     ]
   },
   {
@@ -2863,9 +2857,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/7478253587076"
     ],
-    "URL_DIRECTA": "https://vd734.okcdn.ru/?expires=1796780420291&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.11&type=4&sig=aBZ04NhffPk&ct=0&urls=185.180.203.37&clientType=0&zs=43&id=11028694829700&rjr=8",
+    "URL_DIRECTA": "https://vd734.okcdn.ru/?expires=1796839524760&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.11&type=4&sig=N_6N5aKpaGs&ct=0&urls=185.180.203.37&clientType=0&zs=43&id=11028694829700&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd734.okcdn.ru/?expires=1796780420291&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.11&type=4&sig=aBZ04NhffPk&ct=0&urls=185.180.203.37&clientType=0&zs=43&id=11028694829700&rjr=8"
+      "https://vd734.okcdn.ru/?expires=1796839524760&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.11&type=4&sig=N_6N5aKpaGs&ct=0&urls=185.180.203.37&clientType=0&zs=43&id=11028694829700&rjr=8"
     ]
   },
   {
@@ -2887,9 +2881,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/7477542718084"
     ],
-    "URL_DIRECTA": "https://vd612.okcdn.ru/?expires=1796780422246&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.121&type=2&sig=F85R3zRRt2E&ct=0&urls=95.163.35.8&clientType=0&zs=43&id=6764563663492&rjr=8",
+    "URL_DIRECTA": "https://vd731.okcdn.ru/?expires=1796839527781&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.8&type=2&sig=OJObUO6z7hg&ct=0&urls=178.237.23.104&clientType=0&zs=43&id=6764563663492&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd612.okcdn.ru/?expires=1796780422246&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.121&type=2&sig=F85R3zRRt2E&ct=0&urls=95.163.35.8&clientType=0&zs=43&id=6764563663492&rjr=8"
+      "https://vd731.okcdn.ru/?expires=1796839527781&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.8&type=2&sig=OJObUO6z7hg&ct=0&urls=178.237.23.104&clientType=0&zs=43&id=6764563663492&rjr=8"
     ]
   },
   {
@@ -2911,9 +2905,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/7477505821316"
     ],
-    "URL_DIRECTA": "https://vd501.okcdn.ru/?expires=1796780424172&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.11&type=2&sig=9GGdA9bZdqs&ct=0&urls=185.180.203.105&clientType=0&zs=43&id=6764472240772&rjr=8",
+    "URL_DIRECTA": "https://vd501.okcdn.ru/?expires=1796839530448&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.11&type=2&sig=WIYm-HkyJlA&ct=0&urls=185.180.203.105&clientType=0&zs=43&id=6764472240772&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd501.okcdn.ru/?expires=1796780424172&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.11&type=2&sig=9GGdA9bZdqs&ct=0&urls=185.180.203.105&clientType=0&zs=43&id=6764472240772&rjr=8"
+      "https://vd501.okcdn.ru/?expires=1796839530448&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.11&type=2&sig=WIYm-HkyJlA&ct=0&urls=185.180.203.105&clientType=0&zs=43&id=6764472240772&rjr=8"
     ]
   },
   {
@@ -2935,9 +2929,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/7471216265860"
     ],
-    "URL_DIRECTA": "https://ok6-5.vkuser.net/?expires=1796780425893&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.132&type=3&sig=9BeyAU34T60&ct=0&urls=95.163.35.125%3B178.237.23.20&clientType=0&zs=43&id=14431658379986",
+    "URL_DIRECTA": "https://ok6-5.vkuser.net/?expires=1796839533012&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.132&type=3&sig=ECxGQsRR0kY&ct=0&urls=95.163.35.125%3B178.237.23.20&clientType=0&zs=43&id=14431658379986",
     "URLS_DIRECTAS": [
-      "https://ok6-5.vkuser.net/?expires=1796780425893&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.132&type=3&sig=9BeyAU34T60&ct=0&urls=95.163.35.125%3B178.237.23.20&clientType=0&zs=43&id=14431658379986"
+      "https://ok6-5.vkuser.net/?expires=1796839533012&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.132&type=3&sig=ECxGQsRR0kY&ct=0&urls=95.163.35.125%3B178.237.23.20&clientType=0&zs=43&id=14431658379986"
     ]
   },
   {
@@ -2959,9 +2953,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/7449452677764"
     ],
-    "URL_DIRECTA": "https://vd518.okcdn.ru/?expires=1796780431913&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.28&type=1&sig=E2E5TkaVkzM&ct=0&urls=95.163.35.85&clientType=0&zs=43&id=6718817176196&rjr=8",
+    "URL_DIRECTA": "https://vd518.okcdn.ru/?expires=1796839541399&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.28&type=1&sig=77y_r8pRg6k&ct=0&urls=95.163.35.85&clientType=0&zs=43&id=6718817176196&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd518.okcdn.ru/?expires=1796780431913&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.28&type=1&sig=E2E5TkaVkzM&ct=0&urls=95.163.35.85&clientType=0&zs=43&id=6718817176196&rjr=8"
+      "https://vd518.okcdn.ru/?expires=1796839541399&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.28&type=1&sig=77y_r8pRg6k&ct=0&urls=95.163.35.85&clientType=0&zs=43&id=6718817176196&rjr=8"
     ]
   },
   {
@@ -2983,9 +2977,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/7424576653956"
     ],
-    "URL_DIRECTA": "https://vd708.okcdn.ru/?expires=1796780441692&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.24&type=3&sig=HAAQs28QQNc&ct=0&urls=185.180.203.62&clientType=0&zs=43&id=6678964472452&rjr=8",
+    "URL_DIRECTA": "https://vd708.okcdn.ru/?expires=1796839552508&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.24&type=3&sig=rRuZa6O4WpM&ct=0&urls=185.180.203.62&clientType=0&zs=43&id=6678964472452&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd708.okcdn.ru/?expires=1796780441692&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.24&type=3&sig=HAAQs28QQNc&ct=0&urls=185.180.203.62&clientType=0&zs=43&id=6678964472452&rjr=8"
+      "https://vd708.okcdn.ru/?expires=1796839552508&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.24&type=3&sig=rRuZa6O4WpM&ct=0&urls=185.180.203.62&clientType=0&zs=43&id=6678964472452&rjr=8"
     ]
   },
   {
@@ -3007,10 +3001,8 @@
     "URLS_OKRU": [
       "https://ok.ru/video/7785377630852"
     ],
-    "URL_DIRECTA": "https://vd481.okcdn.ru/?expires=1796780476530&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.98&type=4&sig=7Qf1aMN5R2U&ct=0&urls=176.112.172.91&clientType=0&zs=43&id=7109940152964&rjr=8",
-    "URLS_DIRECTAS": [
-      "https://vd481.okcdn.ru/?expires=1796780476530&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.98&type=4&sig=7Qf1aMN5R2U&ct=0&urls=176.112.172.91&clientType=0&zs=43&id=7109940152964&rjr=8"
-    ]
+    "URL_DIRECTA": "",
+    "URLS_DIRECTAS": []
   },
   {
     "CATEGORIA": "DISNEY_PIXAR",
@@ -3031,9 +3023,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/1867168090756"
     ],
-    "URL_DIRECTA": "https://vd673.okcdn.ru/?expires=1796780478320&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.24&type=4&sig=HAXKPmLdEY0&ct=0&urls=185.180.203.51&clientType=0&zs=43&id=751593785988&rjr=8",
+    "URL_DIRECTA": "https://vd673.okcdn.ru/?expires=1796839608408&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.24&type=4&sig=BIklV9JKOd4&ct=0&urls=185.180.203.51&clientType=0&zs=43&id=751593785988&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd673.okcdn.ru/?expires=1796780478320&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.24&type=4&sig=HAXKPmLdEY0&ct=0&urls=185.180.203.51&clientType=0&zs=43&id=751593785988&rjr=8"
+      "https://vd673.okcdn.ru/?expires=1796839608408&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.24&type=4&sig=BIklV9JKOd4&ct=0&urls=185.180.203.51&clientType=0&zs=43&id=751593785988&rjr=8"
     ]
   },
   {
@@ -3055,9 +3047,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/2823588219574"
     ],
-    "URL_DIRECTA": "https://vd378.okcdn.ru/?expires=1796780480203&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.83&type=4&sig=h8kn6b-rQLI&ct=0&urls=185.180.203.25&clientType=0&zs=43&id=835455355574&rjr=8",
+    "URL_DIRECTA": "https://vd378.okcdn.ru/?expires=1796839610627&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.83&type=4&sig=jVRenC1BC2M&ct=0&urls=185.180.203.25&clientType=0&zs=43&id=835455355574&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd378.okcdn.ru/?expires=1796780480203&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.83&type=4&sig=h8kn6b-rQLI&ct=0&urls=185.180.203.25&clientType=0&zs=43&id=835455355574&rjr=8"
+      "https://vd378.okcdn.ru/?expires=1796839610627&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.83&type=4&sig=jVRenC1BC2M&ct=0&urls=185.180.203.25&clientType=0&zs=43&id=835455355574&rjr=8"
     ]
   },
   {
@@ -3079,9 +3071,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/2879797070518"
     ],
-    "URL_DIRECTA": "https://vd591.okcdn.ru/?expires=1796780482789&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=178.237.29.10&type=4&sig=fkLtGaBei-Q&ct=0&urls=178.237.29.131&clientType=0&zs=43&id=866105035446&rjr=8",
+    "URL_DIRECTA": "https://vd591.okcdn.ru/?expires=1796839612854&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=178.237.29.10&type=4&sig=Zwh3nuohkPA&ct=0&urls=178.237.29.131&clientType=0&zs=43&id=866105035446&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd591.okcdn.ru/?expires=1796780482789&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=178.237.29.10&type=4&sig=fkLtGaBei-Q&ct=0&urls=178.237.29.131&clientType=0&zs=43&id=866105035446&rjr=8"
+      "https://vd591.okcdn.ru/?expires=1796839612854&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=178.237.29.10&type=4&sig=Zwh3nuohkPA&ct=0&urls=178.237.29.131&clientType=0&zs=43&id=866105035446&rjr=8"
     ]
   },
   {
@@ -3103,9 +3095,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/1993814118694"
     ],
-    "URL_DIRECTA": "https://vd617.okcdn.ru/?expires=1796780484709&srcIp=48.217.59.107&pr=5&srcAg=CHROME&rjz=43&ms=185.180.203.16&type=4&sig=FI3qAElsz90&ct=0&urls=95.163.35.119&clientType=0&zs=43&id=420980198002&rjr=8",
+    "URL_DIRECTA": "https://vd617.okcdn.ru/?expires=1796839616326&srcIp=132.196.83.45&pr=5&srcAg=CHROME&rjz=43&ms=185.180.203.16&type=4&sig=gltVfpWarMc&ct=0&urls=95.163.35.119&clientType=0&zs=43&id=420980198002&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd617.okcdn.ru/?expires=1796780484709&srcIp=48.217.59.107&pr=5&srcAg=CHROME&rjz=43&ms=185.180.203.16&type=4&sig=FI3qAElsz90&ct=0&urls=95.163.35.119&clientType=0&zs=43&id=420980198002&rjr=8"
+      "https://vd617.okcdn.ru/?expires=1796839616326&srcIp=132.196.83.45&pr=5&srcAg=CHROME&rjz=43&ms=185.180.203.16&type=4&sig=gltVfpWarMc&ct=0&urls=95.163.35.119&clientType=0&zs=43&id=420980198002&rjr=8"
     ]
   },
   {
@@ -3127,9 +3119,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/15222486272750"
     ],
-    "URL_DIRECTA": "https://ok6-3.vkuser.net/?expires=1796780486640&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.130&type=7&sig=APDI98iFV3A&ct=0&urls=185.180.203.26%3B176.112.172.20&clientType=0&zs=43&id=16981862714094",
+    "URL_DIRECTA": "https://ok6-3.vkuser.net/?expires=1796839618872&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.130&type=7&sig=5yUgYX1wCbE&ct=0&urls=185.180.203.26%3B176.112.172.20&clientType=0&zs=43&id=16981862714094",
     "URLS_DIRECTAS": [
-      "https://ok6-3.vkuser.net/?expires=1796780486640&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.130&type=7&sig=APDI98iFV3A&ct=0&urls=185.180.203.26%3B176.112.172.20&clientType=0&zs=43&id=16981862714094"
+      "https://ok6-3.vkuser.net/?expires=1796839618872&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.130&type=7&sig=5yUgYX1wCbE&ct=0&urls=185.180.203.26%3B176.112.172.20&clientType=0&zs=43&id=16981862714094"
     ]
   },
   {
@@ -3151,9 +3143,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/12403799034606"
     ],
-    "URL_DIRECTA": "https://vd750.okcdn.ru/?expires=1796780490377&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.27&type=7&sig=D3v3t1TNmU4&ct=0&urls=178.237.23.20&clientType=0&zs=43&id=11874613136110&rjr=8",
+    "URL_DIRECTA": "https://vd750.okcdn.ru/?expires=1796839625537&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.27&type=7&sig=6sgQE3F7pms&ct=0&urls=178.237.23.20&clientType=0&zs=43&id=11874613136110&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd750.okcdn.ru/?expires=1796780490377&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.27&type=7&sig=D3v3t1TNmU4&ct=0&urls=178.237.23.20&clientType=0&zs=43&id=11874613136110&rjr=8"
+      "https://vd750.okcdn.ru/?expires=1796839625537&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.27&type=7&sig=6sgQE3F7pms&ct=0&urls=178.237.23.20&clientType=0&zs=43&id=11874613136110&rjr=8"
     ]
   },
   {
@@ -3175,10 +3167,8 @@
     "URLS_OKRU": [
       "https://ok.ru/video/15261832710894"
     ],
-    "URL_DIRECTA": "https://ok6-10.vkuser.net/?expires=1796780492349&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.137&type=7&sig=Qoi5IYtBZ6U&ct=0&urls=95.163.35.82%3B185.180.203.95&clientType=0&zs=43&id=17049617500910",
-    "URLS_DIRECTAS": [
-      "https://ok6-10.vkuser.net/?expires=1796780492349&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.137&type=7&sig=Qoi5IYtBZ6U&ct=0&urls=95.163.35.82%3B185.180.203.95&clientType=0&zs=43&id=17049617500910"
-    ]
+    "URL_DIRECTA": "",
+    "URLS_DIRECTAS": []
   },
   {
     "CATEGORIA": "DISNEY_PIXAR",
@@ -3202,9 +3192,9 @@
     ],
     "METODO": "MANUAL",
     "URLS_DIRECTAS": [
-      "https://ok6-10.vkuser.net/?expires=1796780646651&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.137&type=7&sig=SxEijjlscjQ&ct=0&urls=176.112.172.69%3B95.163.35.35&clientType=0&zs=43&id=17095828179694"
+      "https://ok6-10.vkuser.net/?expires=1796839817876&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.137&type=7&sig=9Bh6JFK3FL8&ct=0&urls=176.112.172.69%3B185.226.55.18&clientType=0&zs=43&id=17095828179694"
     ],
-    "URL_DIRECTA": "https://ok6-10.vkuser.net/?expires=1796780646651&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.137&type=7&sig=SxEijjlscjQ&ct=0&urls=176.112.172.69%3B95.163.35.35&clientType=0&zs=43&id=17095828179694"
+    "URL_DIRECTA": "https://ok6-10.vkuser.net/?expires=1796839817876&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.137&type=7&sig=9Bh6JFK3FL8&ct=0&urls=176.112.172.69%3B185.226.55.18&clientType=0&zs=43&id=17095828179694"
   },
   {
     "CATEGORIA": "DISNEY_PIXAR",
@@ -3225,9 +3215,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/10980461775598"
     ],
-    "URL_DIRECTA": "https://vd355.okcdn.ru/?expires=1796780496188&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=178.237.29.133&type=3&sig=8FPBhbOHn8Y&ct=0&urls=185.226.55.41&clientType=0&zs=43&id=10085852515054&rjr=8",
+    "URL_DIRECTA": "https://vd355.okcdn.ru/?expires=1796839632711&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=178.237.29.133&type=3&sig=0F8EOXk7CY4&ct=0&urls=185.180.203.32&clientType=0&zs=43&id=10085852515054&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd355.okcdn.ru/?expires=1796780496188&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=178.237.29.133&type=3&sig=8FPBhbOHn8Y&ct=0&urls=185.226.55.41&clientType=0&zs=43&id=10085852515054&rjr=8"
+      "https://vd355.okcdn.ru/?expires=1796839632711&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=178.237.29.133&type=3&sig=0F8EOXk7CY4&ct=0&urls=185.180.203.32&clientType=0&zs=43&id=10085852515054&rjr=8"
     ]
   },
   {
@@ -3249,9 +3239,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/10050374666990"
     ],
-    "URL_DIRECTA": "https://vd516.okcdn.ru/?expires=1796780515650&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.26&type=7&sig=dYOhNKKjM1Q&ct=0&urls=178.237.23.78&clientType=0&zs=43&id=8850719640302&rjr=8",
+    "URL_DIRECTA": "https://vd566.okcdn.ru/?expires=1796839660062&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.78&type=7&sig=StucLF5Q0LE&ct=0&urls=176.112.172.22&clientType=0&zs=43&id=8850719640302&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd516.okcdn.ru/?expires=1796780515650&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.26&type=7&sig=dYOhNKKjM1Q&ct=0&urls=178.237.23.78&clientType=0&zs=43&id=8850719640302&rjr=8"
+      "https://vd566.okcdn.ru/?expires=1796839660062&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.78&type=7&sig=StucLF5Q0LE&ct=0&urls=176.112.172.22&clientType=0&zs=43&id=8850719640302&rjr=8"
     ]
   },
   {
@@ -3273,9 +3263,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/10036020775662"
     ],
-    "URL_DIRECTA": "https://vd687.okcdn.ru/?expires=1796780517589&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.3&type=3&sig=5xO-KJ2p064&ct=0&urls=185.226.55.61&clientType=0&zs=43&id=8830539860718&rjr=8",
+    "URL_DIRECTA": "https://vd687.okcdn.ru/?expires=1796839661987&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.3&type=3&sig=WAsNtvT3MVo&ct=0&urls=185.226.55.61&clientType=0&zs=43&id=8830539860718&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd687.okcdn.ru/?expires=1796780517589&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.3&type=3&sig=5xO-KJ2p064&ct=0&urls=185.226.55.61&clientType=0&zs=43&id=8830539860718&rjr=8"
+      "https://vd687.okcdn.ru/?expires=1796839661987&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.3&type=3&sig=WAsNtvT3MVo&ct=0&urls=185.226.55.61&clientType=0&zs=43&id=8830539860718&rjr=8"
     ]
   },
   {
@@ -3297,10 +3287,8 @@
     "URLS_OKRU": [
       "https://ok.ru/video/9952445401838"
     ],
-    "URL_DIRECTA": "https://ok6-4.vkuser.net/?expires=1796780519500&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.131&type=3&sig=01F86AhK_Lg&ct=0&urls=95.163.35.17%3B178.237.23.10&clientType=0&zs=43&id=8709547625198",
-    "URLS_DIRECTAS": [
-      "https://ok6-4.vkuser.net/?expires=1796780519500&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.131&type=3&sig=01F86AhK_Lg&ct=0&urls=95.163.35.17%3B178.237.23.10&clientType=0&zs=43&id=8709547625198"
-    ]
+    "URL_DIRECTA": "",
+    "URLS_DIRECTAS": []
   },
   {
     "CATEGORIA": "DISNEY_PIXAR",
@@ -3321,9 +3309,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/9951553325806"
     ],
-    "URL_DIRECTA": "https://vd292.okcdn.ru/?expires=1796780521421&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.67&type=3&sig=jpSssL4qHG4&ct=0&urls=185.180.203.119&clientType=0&zs=43&id=8708341435118&rjr=8",
+    "URL_DIRECTA": "https://vd292.okcdn.ru/?expires=1796839666982&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.67&type=3&sig=sFNJRoqsX1E&ct=0&urls=185.180.203.119&clientType=0&zs=43&id=8708341435118&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd292.okcdn.ru/?expires=1796780521421&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.67&type=3&sig=jpSssL4qHG4&ct=0&urls=185.180.203.119&clientType=0&zs=43&id=8708341435118&rjr=8"
+      "https://vd292.okcdn.ru/?expires=1796839666982&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.67&type=3&sig=sFNJRoqsX1E&ct=0&urls=185.180.203.119&clientType=0&zs=43&id=8708341435118&rjr=8"
     ]
   },
   {
@@ -3345,9 +3333,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/9906840472302"
     ],
-    "URL_DIRECTA": "https://ok6-7.vkuser.net/?expires=1796780523422&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.134&type=3&sig=vWefd0zjMjQ&ct=0&urls=185.180.203.98%3B95.163.35.119&clientType=0&zs=43&id=8644737895150",
+    "URL_DIRECTA": "https://ok6-7.vkuser.net/?expires=1796839669007&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.134&type=3&sig=N3AjWtFRthQ&ct=0&urls=185.180.203.98%3B95.163.35.119&clientType=0&zs=43&id=8644737895150",
     "URLS_DIRECTAS": [
-      "https://ok6-7.vkuser.net/?expires=1796780523422&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.134&type=3&sig=vWefd0zjMjQ&ct=0&urls=185.180.203.98%3B95.163.35.119&clientType=0&zs=43&id=8644737895150"
+      "https://ok6-7.vkuser.net/?expires=1796839669007&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.134&type=3&sig=N3AjWtFRthQ&ct=0&urls=185.180.203.98%3B95.163.35.119&clientType=0&zs=43&id=8644737895150"
     ]
   },
   {
@@ -3369,9 +3357,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/9823113448174"
     ],
-    "URL_DIRECTA": "https://vd348.okcdn.ru/?expires=1796780525389&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.79&type=7&sig=Om9soQAR4A8&ct=0&urls=176.112.172.34&clientType=0&zs=43&id=8513637255918&rjr=8",
+    "URL_DIRECTA": "https://ok6-15.vkuser.net/?expires=1796839671254&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.142&type=7&sig=g83pD5ZU8l4&ct=0&urls=95.163.35.79%3B176.112.172.34&clientType=0&zs=43&id=8513637255918",
     "URLS_DIRECTAS": [
-      "https://vd348.okcdn.ru/?expires=1796780525389&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.79&type=7&sig=Om9soQAR4A8&ct=0&urls=176.112.172.34&clientType=0&zs=43&id=8513637255918&rjr=8"
+      "https://ok6-15.vkuser.net/?expires=1796839671254&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.142&type=7&sig=g83pD5ZU8l4&ct=0&urls=95.163.35.79%3B176.112.172.34&clientType=0&zs=43&id=8513637255918"
     ]
   },
   {
@@ -3393,9 +3381,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/9811901549294"
     ],
-    "URL_DIRECTA": "https://vd576.okcdn.ru/?expires=1796780527310&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.98&type=3&sig=pgfESpjLPkU&ct=0&urls=176.112.172.34&clientType=0&zs=43&id=15230294428398&rjr=8",
+    "URL_DIRECTA": "https://vd576.okcdn.ru/?expires=1796839673661&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.98&type=3&sig=bRlTHHbFy4c&ct=0&urls=176.112.172.34&clientType=0&zs=43&id=15230294428398&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd576.okcdn.ru/?expires=1796780527310&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.98&type=3&sig=pgfESpjLPkU&ct=0&urls=176.112.172.34&clientType=0&zs=43&id=15230294428398&rjr=8"
+      "https://vd576.okcdn.ru/?expires=1796839673661&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.98&type=3&sig=bRlTHHbFy4c&ct=0&urls=176.112.172.34&clientType=0&zs=43&id=15230294428398&rjr=8"
     ]
   },
   {
@@ -3417,9 +3405,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/9761679674094"
     ],
-    "URL_DIRECTA": "https://vd539.okcdn.ru/?expires=1796780529357&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.49&type=3&sig=Z4-TNXd_VQ0&ct=0&urls=178.237.23.126&clientType=0&zs=43&id=8420105259758&rjr=8",
+    "URL_DIRECTA": "https://vd539.okcdn.ru/?expires=1796839676909&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.49&type=3&sig=nN1hul2TtVY&ct=0&urls=178.237.23.126&clientType=0&zs=43&id=8420105259758&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd539.okcdn.ru/?expires=1796780529357&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.49&type=3&sig=Z4-TNXd_VQ0&ct=0&urls=178.237.23.126&clientType=0&zs=43&id=8420105259758&rjr=8"
+      "https://vd539.okcdn.ru/?expires=1796839676909&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.49&type=3&sig=nN1hul2TtVY&ct=0&urls=178.237.23.126&clientType=0&zs=43&id=8420105259758&rjr=8"
     ]
   },
   {
@@ -3441,9 +3429,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/16224128404164"
     ],
-    "URL_DIRECTA": "https://vd614.okcdn.ru/?expires=1796780548632&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.15&type=2&sig=j_6d0tNGuWg&ct=0&urls=178.237.23.19&clientType=0&zs=43&id=19088256273092&rjr=8",
+    "URL_DIRECTA": "https://vd668.okcdn.ru/?expires=1796839701670&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.19&type=2&sig=ZhDuwdT3uWg&ct=0&urls=185.180.203.15&clientType=0&zs=43&id=19088256273092&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd614.okcdn.ru/?expires=1796780548632&srcIp=48.217.59.107&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.15&type=2&sig=j_6d0tNGuWg&ct=0&urls=178.237.23.19&clientType=0&zs=43&id=19088256273092&rjr=8"
+      "https://vd668.okcdn.ru/?expires=1796839701670&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.19&type=2&sig=ZhDuwdT3uWg&ct=0&urls=185.180.203.15&clientType=0&zs=43&id=19088256273092&rjr=8"
     ]
   },
   {
@@ -3465,8 +3453,10 @@
     "URLS_OKRU": [
       "https://ok.ru/video/10781343550190"
     ],
-    "URL_DIRECTA": "",
-    "URLS_DIRECTAS": []
+    "URL_DIRECTA": "https://ok6-12.vkuser.net/?expires=1796839706620&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.139&type=7&sig=b_e5QadQD1I&ct=0&urls=185.180.203.45%3B178.237.23.41&clientType=0&zs=43&id=9825393380078",
+    "URLS_DIRECTAS": [
+      "https://ok6-12.vkuser.net/?expires=1796839706620&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.139&type=7&sig=b_e5QadQD1I&ct=0&urls=185.180.203.45%3B178.237.23.41&clientType=0&zs=43&id=9825393380078"
+    ]
   },
   {
     "CATEGORIA": "DISNEY_PIXAR",
@@ -3487,8 +3477,10 @@
     "URLS_OKRU": [
       "https://ok.ru/video/15235336964846"
     ],
-    "URL_DIRECTA": "",
-    "URLS_DIRECTAS": []
+    "URL_DIRECTA": "https://ok6-9.vkuser.net/?expires=1796839709014&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.136&type=3&subId=17003706190574&sig=whP3tcS4hVg&ct=0&urls=185.226.55.57%3B95.163.35.19&clientType=0&zs=43&id=17003706190574",
+    "URLS_DIRECTAS": [
+      "https://ok6-9.vkuser.net/?expires=1796839709014&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.136&type=3&subId=17003706190574&sig=whP3tcS4hVg&ct=0&urls=185.226.55.57%3B95.163.35.19&clientType=0&zs=43&id=17003706190574"
+    ]
   },
   {
     "CATEGORIA": "DISNEY_PIXAR",
@@ -3510,9 +3502,9 @@
     "URLS": [
       "https://videa.hu/videok/film-animacio/gigiel-cascanueces-y-los-cuatro-PhkBeRx7ciH7Ar3F"
     ],
-    "URL_DIRECTA": "https://videa.hu/static/360p/8.2922036.2521096.1.0.1.1?md5=Fc47MFmey-GsyLuta4KRaw&expires=1796722960",
+    "URL_DIRECTA": "https://videa.hu/static/360p/8.2922036.2521096.1.0.1.1?md5=n01sXxL2ECQx2M01yRCwlg&expires=1796782116",
     "URLS_DIRECTAS": [
-      "https://videa.hu/static/360p/8.2922036.2521096.1.0.1.1?md5=Fc47MFmey-GsyLuta4KRaw&expires=1796722960"
+      "https://videa.hu/static/360p/8.2922036.2521096.1.0.1.1?md5=n01sXxL2ECQx2M01yRCwlg&expires=1796782116"
     ]
   },
   {
@@ -3535,9 +3527,9 @@
     "URLS": [
       "https://videa.hu/videok/film-animacio/wish-el-poder-de-los-FLBZA5IfpTPqCisq"
     ],
-    "URL_DIRECTA": "https://videa.hu/static/w720p/8.3292847.2544586.1.0.1.1?md5=h3oaSVLTX3Jz8xMkS_O6pw&expires=1796722972",
+    "URL_DIRECTA": "https://videa.hu/static/w720p/8.3292847.2544586.1.0.1.1?md5=uFtlDcMOql5VekQT4nDRjA&expires=1796782129",
     "URLS_DIRECTAS": [
-      "https://videa.hu/static/w720p/8.3292847.2544586.1.0.1.1?md5=h3oaSVLTX3Jz8xMkS_O6pw&expires=1796722972"
+      "https://videa.hu/static/w720p/8.3292847.2544586.1.0.1.1?md5=uFtlDcMOql5VekQT4nDRjA&expires=1796782129"
     ]
   },
   {
@@ -3560,9 +3552,9 @@
     "URLS": [
       "https://videa.hu/videok/film-animacio/tron-legacy-dan-VRz6rBHcfqVlqqgg"
     ],
-    "URL_DIRECTA": "https://videa.hu/static/w720p/8.3179649.2544586.1.0.1.1?md5=Vvcga18ZYlhljyIjSYLvPA&expires=1796722986",
+    "URL_DIRECTA": "https://videa.hu/static/w720p/8.3179649.2544586.1.0.1.1?md5=kS5IqxcPi6ZNYqjQgDXfYg&expires=1796782146",
     "URLS_DIRECTAS": [
-      "https://videa.hu/static/w720p/8.3179649.2544586.1.0.1.1?md5=Vvcga18ZYlhljyIjSYLvPA&expires=1796722986"
+      "https://videa.hu/static/w720p/8.3179649.2544586.1.0.1.1?md5=kS5IqxcPi6ZNYqjQgDXfYg&expires=1796782146"
     ]
   },
   {
@@ -3585,9 +3577,9 @@
     "URLS": [
       "https://videa.hu/videok/film-animacio/raya-y-el-ultimo-dragon-gtjyx0xrv0Jd1NNN"
     ],
-    "URL_DIRECTA": "https://videa.hu/static/w720p/8.3081102.2544586.1.0.1.1?md5=pvquIvTHUDxVGyRvtK-41A&expires=1796722989",
+    "URL_DIRECTA": "https://videa.hu/static/w720p/8.3081102.2544586.1.0.1.1?md5=Tho0_bFjQFTT_W1fjDZbZQ&expires=1796782150",
     "URLS_DIRECTAS": [
-      "https://videa.hu/static/w720p/8.3081102.2544586.1.0.1.1?md5=pvquIvTHUDxVGyRvtK-41A&expires=1796722989"
+      "https://videa.hu/static/w720p/8.3081102.2544586.1.0.1.1?md5=Tho0_bFjQFTT_W1fjDZbZQ&expires=1796782150"
     ]
   },
   {
@@ -3610,9 +3602,9 @@
     "URLS": [
       "https://videa.hu/videok/film-animacio/gigialaddin-2-el-retorno-de-qe6e2othPRJzl3T5"
     ],
-    "URL_DIRECTA": "https://videa.hu/static/w480p/8.3523723.2597927.1.0.1.1?md5=DCZ4aUi9bn9S_2P2vUKZEw&expires=1796723037",
+    "URL_DIRECTA": "https://videa.hu/static/w480p/8.3523723.2597927.1.0.1.1?md5=k4phd9hhw_zyTRphaV8zyA&expires=1796782205",
     "URLS_DIRECTAS": [
-      "https://videa.hu/static/w480p/8.3523723.2597927.1.0.1.1?md5=DCZ4aUi9bn9S_2P2vUKZEw&expires=1796723037"
+      "https://videa.hu/static/w480p/8.3523723.2597927.1.0.1.1?md5=k4phd9hhw_zyTRphaV8zyA&expires=1796782205"
     ]
   },
   {
@@ -3635,9 +3627,9 @@
     "URLS": [
       "https://videa.hu/videok/film-animacio/gigialaddin-1992-latino-yXjipIfywPjCLS6N"
     ],
-    "URL_DIRECTA": "https://videa.hu/static/w1080p/8.3523727.2597927.1.0.1.1?md5=zavgOxlVjOnyPyJM3ZjSNQ&expires=1796723040",
+    "URL_DIRECTA": "https://videa.hu/static/w1080p/8.3523727.2597927.1.0.1.1?md5=AJkc7ub0AegeidwzhLAlmw&expires=1796782208",
     "URLS_DIRECTAS": [
-      "https://videa.hu/static/w1080p/8.3523727.2597927.1.0.1.1?md5=zavgOxlVjOnyPyJM3ZjSNQ&expires=1796723040"
+      "https://videa.hu/static/w1080p/8.3523727.2597927.1.0.1.1?md5=AJkc7ub0AegeidwzhLAlmw&expires=1796782208"
     ]
   },
   {
@@ -3661,10 +3653,8 @@
       "https://ok.ru/video/15320781818606"
     ],
     "METODO": "MANUAL",
-    "URLS_DIRECTAS": [
-      "https://ok6-9.vkuser.net/?expires=1796780642613&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.136&type=7&sig=XumP7Nll75I&ct=0&urls=95.163.35.83%3B176.112.172.48&clientType=0&zs=43&id=17151597677294"
-    ],
-    "URL_DIRECTA": "https://ok6-9.vkuser.net/?expires=1796780642613&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.136&type=7&sig=XumP7Nll75I&ct=0&urls=95.163.35.83%3B176.112.172.48&clientType=0&zs=43&id=17151597677294"
+    "URLS_DIRECTAS": [],
+    "URL_DIRECTA": ""
   },
   {
     "CATEGORIA": "DISNEY_PIXAR",
@@ -3688,9 +3678,9 @@
     ],
     "METODO": "MANUAL",
     "URLS_DIRECTAS": [
-      "https://ok6-9.vkuser.net/?expires=1796780644634&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.136&type=7&sig=EpQzTHUXOQQ&ct=0&urls=95.163.35.83%3B176.112.172.48&clientType=0&zs=43&id=17151597677294"
+      "https://ok6-9.vkuser.net/?expires=1796839812670&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.136&type=7&sig=oD0arUmTEbE&ct=0&urls=95.163.35.83%3B176.112.172.48&clientType=0&zs=43&id=17151597677294"
     ],
-    "URL_DIRECTA": "https://ok6-9.vkuser.net/?expires=1796780644634&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.136&type=7&sig=EpQzTHUXOQQ&ct=0&urls=95.163.35.83%3B176.112.172.48&clientType=0&zs=43&id=17151597677294"
+    "URL_DIRECTA": "https://ok6-9.vkuser.net/?expires=1796839812670&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.136&type=7&sig=oD0arUmTEbE&ct=0&urls=95.163.35.83%3B176.112.172.48&clientType=0&zs=43&id=17151597677294"
   },
   {
     "CATEGORIA": "DISNEY_PIXAR",
@@ -4001,10 +3991,8 @@
       "https://ok.ru/video/15469616696046"
     ],
     "METODO": "MANUAL",
-    "URLS_DIRECTAS": [
-      "https://ok6-1.vkuser.net/?expires=1796780657769&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.128&type=7&sig=l6pbWBY-66Q&ct=0&urls=185.226.55.31%3B178.237.29.130&clientType=0&zs=43&id=17408444467950&scl=5"
-    ],
-    "URL_DIRECTA": "https://ok6-1.vkuser.net/?expires=1796780657769&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.128&type=7&sig=l6pbWBY-66Q&ct=0&urls=185.226.55.31%3B178.237.29.130&clientType=0&zs=43&id=17408444467950&scl=5"
+    "URLS_DIRECTAS": [],
+    "URL_DIRECTA": ""
   },
   {
     "CATEGORIA": "DISNEY_PIXAR",
@@ -4028,9 +4016,9 @@
     ],
     "METODO": "MANUAL",
     "URLS_DIRECTAS": [
-      "https://ok6-10.vkuser.net/?expires=1796780659864&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.137&type=7&sig=jNr9dFmnM3A&ct=0&urls=185.226.55.98%3B176.112.172.76&clientType=0&zs=43&id=17206157249262"
+      "https://ok6-10.vkuser.net/?expires=1796839831674&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.137&type=7&sig=pCQ9e-LVxQY&ct=0&urls=185.226.55.98%3B95.163.35.59&clientType=0&zs=43&id=17206157249262"
     ],
-    "URL_DIRECTA": "https://ok6-10.vkuser.net/?expires=1796780659864&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.137&type=7&sig=jNr9dFmnM3A&ct=0&urls=185.226.55.98%3B176.112.172.76&clientType=0&zs=43&id=17206157249262"
+    "URL_DIRECTA": "https://ok6-10.vkuser.net/?expires=1796839831674&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.137&type=7&sig=pCQ9e-LVxQY&ct=0&urls=185.226.55.98%3B95.163.35.59&clientType=0&zs=43&id=17206157249262"
   },
   {
     "CATEGORIA": "DISNEY_PIXAR",
@@ -4101,8 +4089,10 @@
       "https://ok.ru/video/14044119894766"
     ],
     "METODO": "MANUAL",
-    "URLS_DIRECTAS": [],
-    "URL_DIRECTA": ""
+    "URLS_DIRECTAS": [
+      "https://ok6-14.vkuser.net/?expires=1796839838208&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.141&type=7&sig=o6-i0D91RcY&ct=0&urls=176.112.172.49%3B185.226.55.110&clientType=0&zs=43&id=14875721665262"
+    ],
+    "URL_DIRECTA": "https://ok6-14.vkuser.net/?expires=1796839838208&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.141&type=7&sig=o6-i0D91RcY&ct=0&urls=176.112.172.49%3B185.226.55.110&clientType=0&zs=43&id=14875721665262"
   },
   {
     "CATEGORIA": "DISNEY_PIXAR",
@@ -4126,9 +4116,9 @@
     ],
     "METODO": "MANUAL",
     "URLS_DIRECTAS": [
-      "https://ok6-4.vkuser.net/?expires=1796780725746&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.131&type=7&sig=1QvOrCiXUXI&ct=0&urls=95.163.35.70%3B185.180.203.53&clientType=0&zs=43&id=16850555439854"
+      "https://ok6-4.vkuser.net/?expires=1796839910546&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.131&type=7&sig=WAWXWx6tj9k&ct=0&urls=95.163.35.70%3B185.180.203.53&clientType=0&zs=43&id=16850555439854"
     ],
-    "URL_DIRECTA": "https://ok6-4.vkuser.net/?expires=1796780725746&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.131&type=7&sig=1QvOrCiXUXI&ct=0&urls=95.163.35.70%3B185.180.203.53&clientType=0&zs=43&id=16850555439854"
+    "URL_DIRECTA": "https://ok6-4.vkuser.net/?expires=1796839910546&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.131&type=7&sig=WAWXWx6tj9k&ct=0&urls=95.163.35.70%3B185.180.203.53&clientType=0&zs=43&id=16850555439854"
   },
   {
     "CATEGORIA": "DISNEY_PIXAR",
@@ -4176,8 +4166,8 @@
     ],
     "METODO": "MANUAL",
     "URLS_DIRECTAS": [
-      "https://ok6-5.vkuser.net/?expires=1796780763231&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.132&type=7&sig=ty7vLRj43RQ&ct=0&urls=176.112.172.120%3B185.180.203.30&clientType=0&zs=43&id=14920513358574"
+      "https://ok6-5.vkuser.net/?expires=1796839957011&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.132&type=7&sig=uJoXjp-IMxI&ct=0&urls=176.112.172.120%3B185.180.203.30&clientType=0&zs=43&id=14920513358574"
     ],
-    "URL_DIRECTA": "https://ok6-5.vkuser.net/?expires=1796780763231&srcIp=48.217.59.107&pr=10&srcAg=CHROME&ms=95.142.206.132&type=7&sig=ty7vLRj43RQ&ct=0&urls=176.112.172.120%3B185.180.203.30&clientType=0&zs=43&id=14920513358574"
+    "URL_DIRECTA": "https://ok6-5.vkuser.net/?expires=1796839957011&srcIp=132.196.83.45&pr=10&srcAg=CHROME&ms=95.142.206.132&type=7&sig=uJoXjp-IMxI&ct=0&urls=176.112.172.120%3B185.180.203.30&clientType=0&zs=43&id=14920513358574"
   }
 ]
