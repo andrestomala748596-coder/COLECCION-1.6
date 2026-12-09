@@ -18,9 +18,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/14766848412262"
     ],
-    "URL_DIRECTA": "https://vd548.okcdn.ru/?expires=1796839202150&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.58&type=3&sig=6SSodk8lQA4&ct=0&urls=178.237.23.19&clientType=0&zs=43&id=15539586927206&rjr=8&scl=5",
+    "URL_DIRECTA": "https://vd548.okcdn.ru/?expires=1796873735370&srcIp=52.176.37.73&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.58&type=3&sig=DlL42VgtQ_Y&ct=0&urls=178.237.23.19&clientType=0&zs=43&id=15539586927206&rjr=8&scl=5",
     "URLS_DIRECTAS": [
-      "https://vd548.okcdn.ru/?expires=1796839202150&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.58&type=3&sig=6SSodk8lQA4&ct=0&urls=178.237.23.19&clientType=0&zs=43&id=15539586927206&rjr=8&scl=5"
+      "https://vd548.okcdn.ru/?expires=1796873735370&srcIp=52.176.37.73&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.58&type=3&sig=DlL42VgtQ_Y&ct=0&urls=178.237.23.19&clientType=0&zs=43&id=15539586927206&rjr=8&scl=5"
     ]
   },
   {
@@ -42,8 +42,10 @@
     "URLS_OKRU": [
       "https://ok.ru/video/14766751287910"
     ],
-    "URL_DIRECTA": "",
-    "URLS_DIRECTAS": []
+    "URL_DIRECTA": "https://vd714.okcdn.ru/?expires=1796873744491&srcIp=52.176.37.73&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.30&type=3&sig=zd0lKnJIhzM&ct=0&urls=178.237.23.50&clientType=0&zs=43&id=15539455330918&rjr=8",
+    "URLS_DIRECTAS": [
+      "https://vd714.okcdn.ru/?expires=1796873744491&srcIp=52.176.37.73&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.30&type=3&sig=zd0lKnJIhzM&ct=0&urls=178.237.23.50&clientType=0&zs=43&id=15539455330918&rjr=8"
+    ]
   },
   {
     "CATEGORIA": "TOM_Y_JERRY",
@@ -86,10 +88,8 @@
     "URLS_OKRU": [
       "https://ok.ru/video/14766664256102"
     ],
-    "URL_DIRECTA": "https://vd633.okcdn.ru/?expires=1796839207783&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.30&type=3&sig=lpyXE1Q5ESc&ct=0&urls=176.112.172.78&clientType=0&zs=43&id=15539257739878&rjr=8",
-    "URLS_DIRECTAS": [
-      "https://vd633.okcdn.ru/?expires=1796839207783&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.30&type=3&sig=lpyXE1Q5ESc&ct=0&urls=176.112.172.78&clientType=0&zs=43&id=15539257739878&rjr=8"
-    ]
+    "URL_DIRECTA": "",
+    "URLS_DIRECTAS": []
   },
   {
     "CATEGORIA": "TOM_Y_JERRY",
@@ -110,9 +110,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/7265551387238"
     ],
-    "URL_DIRECTA": "https://vd705.okcdn.ru/?expires=1796839222727&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.21&type=2&sig=8WId4zuHLDA&ct=0&urls=178.237.23.20&clientType=0&zs=43&id=5922442447462&rjr=8",
+    "URL_DIRECTA": "https://vd705.okcdn.ru/?expires=1796873766261&srcIp=52.176.37.73&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.21&type=2&sig=ufaRWatGXQQ&ct=0&urls=95.163.35.15&clientType=0&zs=43&id=5922442447462&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd705.okcdn.ru/?expires=1796839222727&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.21&type=2&sig=8WId4zuHLDA&ct=0&urls=178.237.23.20&clientType=0&zs=43&id=5922442447462&rjr=8"
+      "https://vd705.okcdn.ru/?expires=1796873766261&srcIp=52.176.37.73&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.21&type=2&sig=ufaRWatGXQQ&ct=0&urls=95.163.35.15&clientType=0&zs=43&id=5922442447462&rjr=8"
     ]
   },
   {
@@ -134,9 +134,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/7265551256166"
     ],
-    "URL_DIRECTA": "https://vd372.okcdn.ru/?expires=1796839225214&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.85&type=2&sig=th44PNCOihc&ct=0&urls=185.226.55.43&clientType=0&zs=43&id=5922440284774&rjr=8",
+    "URL_DIRECTA": "https://vd372.okcdn.ru/?expires=1796873769282&srcIp=52.176.37.73&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.85&type=2&sig=Y0ksuRQW_60&ct=0&urls=185.226.55.43&clientType=0&zs=43&id=5922440284774&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd372.okcdn.ru/?expires=1796839225214&srcIp=132.196.83.45&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.85&type=2&sig=th44PNCOihc&ct=0&urls=185.226.55.43&clientType=0&zs=43&id=5922440284774&rjr=8"
+      "https://vd372.okcdn.ru/?expires=1796873769282&srcIp=52.176.37.73&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.85&type=2&sig=Y0ksuRQW_60&ct=0&urls=185.226.55.43&clientType=0&zs=43&id=5922440284774&rjr=8"
     ]
   }
 ]
