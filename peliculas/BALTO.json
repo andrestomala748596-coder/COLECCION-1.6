@@ -18,9 +18,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/9033312242299"
     ],
-    "URL_DIRECTA": "https://vd338.okcdn.ru/?expires=1797950180694&srcIp=128.85.69.200&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.77&type=3&sig=4w4RDOXOPPU&ct=0&urls=185.226.55.101&clientType=0&zs=43&id=7846414322299&rjr=8",
+    "URL_DIRECTA": "https://vd338.okcdn.ru/?expires=1797984932707&srcIp=3.42.157.95&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.77&type=3&sig=LasGwTtNi8s&ct=0&urls=95.163.35.6&clientType=0&zs=43&id=7846414322299&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd338.okcdn.ru/?expires=1797950180694&srcIp=128.85.69.200&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.77&type=3&sig=4w4RDOXOPPU&ct=0&urls=185.226.55.101&clientType=0&zs=43&id=7846414322299&rjr=8"
+      "https://vd338.okcdn.ru/?expires=1797984932707&srcIp=3.42.157.95&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.77&type=3&sig=LasGwTtNi8s&ct=0&urls=95.163.35.6&clientType=0&zs=43&id=7846414322299&rjr=8"
     ]
   },
   {
@@ -42,8 +42,10 @@
     "URLS_OKRU": [
       "https://ok.ru/video/9033310276219"
     ],
-    "URL_DIRECTA": "",
-    "URLS_DIRECTAS": []
+    "URL_DIRECTA": "https://vd274.okcdn.ru/?expires=1797984935023&srcIp=3.42.157.95&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.54&type=3&sig=C74a2t4xu7Y&ct=0&urls=95.163.35.62&clientType=0&zs=43&id=7846410717819&rjr=8",
+    "URLS_DIRECTAS": [
+      "https://vd274.okcdn.ru/?expires=1797984935023&srcIp=3.42.157.95&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.54&type=3&sig=C74a2t4xu7Y&ct=0&urls=95.163.35.62&clientType=0&zs=43&id=7846410717819&rjr=8"
+    ]
   },
   {
     "CATEGORIA": "BALTO",
@@ -64,9 +66,7 @@
     "URLS_OKRU": [
       "https://ok.ru/video/9033311455867"
     ],
-    "URL_DIRECTA": "https://vd591.okcdn.ru/?expires=1797950185711&srcIp=128.85.69.200&pr=10&srcAg=CHROME&rjz=43&ms=178.237.29.10&type=3&sig=IE_eRXjsZJ4&ct=0&urls=176.112.172.23&clientType=0&zs=43&id=7846412225147&rjr=8&scl=5",
-    "URLS_DIRECTAS": [
-      "https://vd591.okcdn.ru/?expires=1797950185711&srcIp=128.85.69.200&pr=10&srcAg=CHROME&rjz=43&ms=178.237.29.10&type=3&sig=IE_eRXjsZJ4&ct=0&urls=176.112.172.23&clientType=0&zs=43&id=7846412225147&rjr=8&scl=5"
-    ]
+    "URL_DIRECTA": "",
+    "URLS_DIRECTAS": []
   }
 ]
