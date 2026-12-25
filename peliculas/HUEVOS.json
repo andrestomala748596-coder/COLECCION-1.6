@@ -18,10 +18,8 @@
     "URLS_OKRU": [
       "https://ok.ru/video/7498550676100"
     ],
-    "URL_DIRECTA": "https://vd700.okcdn.ru/?expires=1798294904901&srcIp=52.156.110.68&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.16&type=0&sig=unIvi-BgGiU&ct=0&urls=185.226.55.19&clientType=0&zs=43&id=6799060699780&rjr=8",
-    "URLS_DIRECTAS": [
-      "https://vd700.okcdn.ru/?expires=1798294904901&srcIp=52.156.110.68&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.16&type=0&sig=unIvi-BgGiU&ct=0&urls=185.226.55.19&clientType=0&zs=43&id=6799060699780&rjr=8"
-    ]
+    "URL_DIRECTA": "",
+    "URLS_DIRECTAS": []
   },
   {
     "CATEGORIA": "HUEVOS",
@@ -64,8 +62,10 @@
     "URLS_OKRU": [
       "https://ok.ru/video/7499073063556"
     ],
-    "URL_DIRECTA": "",
-    "URLS_DIRECTAS": []
+    "URL_DIRECTA": "https://vd506.okcdn.ru/?expires=1798325407476&srcIp=172.132.53.38&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.16&type=5&sig=JgigT8CPzw0&ct=0&urls=185.180.203.35&clientType=0&zs=43&id=6800058354308&rjr=8",
+    "URLS_DIRECTAS": [
+      "https://vd506.okcdn.ru/?expires=1798325407476&srcIp=172.132.53.38&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.16&type=5&sig=JgigT8CPzw0&ct=0&urls=185.180.203.35&clientType=0&zs=43&id=6800058354308&rjr=8"
+    ]
   },
   {
     "CATEGORIA": "HUEVOS",
@@ -86,9 +86,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/7498259761796"
     ],
-    "URL_DIRECTA": "https://vd706.okcdn.ru/?expires=1798294927447&srcIp=52.156.110.68&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.22&type=2&sig=1DLgS0edSAM&ct=0&urls=95.163.35.34&clientType=0&zs=43&id=6798751304324&rjr=8",
+    "URL_DIRECTA": "https://vd706.okcdn.ru/?expires=1798325409424&srcIp=172.132.53.38&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.22&type=2&sig=seX7N6o5-pE&ct=0&urls=95.163.35.34&clientType=0&zs=43&id=6798751304324&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd706.okcdn.ru/?expires=1798294927447&srcIp=52.156.110.68&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.22&type=2&sig=1DLgS0edSAM&ct=0&urls=95.163.35.34&clientType=0&zs=43&id=6798751304324&rjr=8"
+      "https://vd706.okcdn.ru/?expires=1798325409424&srcIp=172.132.53.38&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.22&type=2&sig=seX7N6o5-pE&ct=0&urls=95.163.35.34&clientType=0&zs=43&id=6798751304324&rjr=8"
     ]
   }
 ]
