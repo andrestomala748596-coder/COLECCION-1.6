@@ -18,8 +18,10 @@
     "URLS_OKRU": [
       "https://ok.ru/video/10214016944878"
     ],
-    "URL_DIRECTA": "",
-    "URLS_DIRECTAS": []
+    "URL_DIRECTA": "https://vd547.okcdn.ru/?expires=1798407728284&srcIp=20.25.10.67&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.57&type=3&sig=8tzRVwpWkXw&ct=0&urls=95.163.35.17&clientType=0&zs=43&id=9083601685230&rjr=8",
+    "URLS_DIRECTAS": [
+      "https://vd547.okcdn.ru/?expires=1798407728284&srcIp=20.25.10.67&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.57&type=3&sig=8tzRVwpWkXw&ct=0&urls=95.163.35.17&clientType=0&zs=43&id=9083601685230&rjr=8"
+    ]
   },
   {
     "CATEGORIA": "POKEMON",
@@ -40,9 +42,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/10213891443438"
     ],
-    "URL_DIRECTA": "https://vd659.okcdn.ru/?expires=1798375799753&srcIp=172.208.101.225&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.10&type=3&sig=9v0R18DNdDU&ct=0&urls=185.226.55.107&clientType=0&zs=43&id=9083416742638&rjr=8",
+    "URL_DIRECTA": "https://vd659.okcdn.ru/?expires=1798407730247&srcIp=20.25.10.67&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.10&type=3&sig=OYaxHufrsWM&ct=0&urls=95.163.35.94&clientType=0&zs=43&id=9083416742638&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd659.okcdn.ru/?expires=1798375799753&srcIp=172.208.101.225&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.10&type=3&sig=9v0R18DNdDU&ct=0&urls=185.226.55.107&clientType=0&zs=43&id=9083416742638&rjr=8"
+      "https://vd659.okcdn.ru/?expires=1798407730247&srcIp=20.25.10.67&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.10&type=3&sig=OYaxHufrsWM&ct=0&urls=95.163.35.94&clientType=0&zs=43&id=9083416742638&rjr=8"
     ]
   },
   {
@@ -64,10 +66,8 @@
     "URLS_OKRU": [
       "https://ok.ru/video/10207933893358"
     ],
-    "URL_DIRECTA": "https://vd711.okcdn.ru/?expires=1798375801520&srcIp=172.208.101.225&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.27&type=3&sig=o0GdHwfMHKA&ct=0&urls=185.226.55.48&clientType=0&zs=43&id=9074635770606&rjr=8",
-    "URLS_DIRECTAS": [
-      "https://vd711.okcdn.ru/?expires=1798375801520&srcIp=172.208.101.225&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.27&type=3&sig=o0GdHwfMHKA&ct=0&urls=185.226.55.48&clientType=0&zs=43&id=9074635770606&rjr=8"
-    ]
+    "URL_DIRECTA": "",
+    "URLS_DIRECTAS": []
   },
   {
     "CATEGORIA": "POKEMON",
@@ -88,9 +88,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/10213846485742"
     ],
-    "URL_DIRECTA": "https://vd557.okcdn.ru/?expires=1798375803789&srcIp=172.208.101.225&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.67&type=3&sig=hVJAO2ySptk&ct=0&urls=178.237.23.12&clientType=0&zs=43&id=9083347995374&rjr=8",
+    "URL_DIRECTA": "https://vd557.okcdn.ru/?expires=1798407734386&srcIp=20.25.10.67&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.67&type=3&sig=lseoALk-KNk&ct=0&urls=178.237.23.12&clientType=0&zs=43&id=9083347995374&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd557.okcdn.ru/?expires=1798375803789&srcIp=172.208.101.225&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.67&type=3&sig=hVJAO2ySptk&ct=0&urls=178.237.23.12&clientType=0&zs=43&id=9083347995374&rjr=8"
+      "https://vd557.okcdn.ru/?expires=1798407734386&srcIp=20.25.10.67&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.67&type=3&sig=lseoALk-KNk&ct=0&urls=178.237.23.12&clientType=0&zs=43&id=9083347995374&rjr=8"
     ]
   },
   {
@@ -112,9 +112,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/10209735346926"
     ],
-    "URL_DIRECTA": "https://vd549.okcdn.ru/?expires=1798375805763&srcIp=172.208.101.225&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.59&type=3&sig=uQT5Y44a51o&ct=0&urls=176.112.172.11&clientType=0&zs=43&id=9077317372654&rjr=8",
+    "URL_DIRECTA": "https://ok6-13.vkuser.net/?expires=1798407736329&srcIp=20.25.10.67&pr=10&srcAg=CHROME&ms=95.142.206.140&type=3&sig=EYb48AX6ctk&ct=0&urls=185.226.55.59%3B95.163.35.10&clientType=0&zs=43&id=9077317372654",
     "URLS_DIRECTAS": [
-      "https://vd549.okcdn.ru/?expires=1798375805763&srcIp=172.208.101.225&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.59&type=3&sig=uQT5Y44a51o&ct=0&urls=176.112.172.11&clientType=0&zs=43&id=9077317372654&rjr=8"
+      "https://ok6-13.vkuser.net/?expires=1798407736329&srcIp=20.25.10.67&pr=10&srcAg=CHROME&ms=95.142.206.140&type=3&sig=EYb48AX6ctk&ct=0&urls=185.226.55.59%3B95.163.35.10&clientType=0&zs=43&id=9077317372654"
     ]
   },
   {
@@ -136,9 +136,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/10209981565678"
     ],
-    "URL_DIRECTA": "https://vd536.okcdn.ru/?expires=1798375807952&srcIp=172.208.101.225&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.46&type=3&sig=AimFVydsB-0&ct=0&urls=178.237.23.8&clientType=0&zs=43&id=9077719042798&rjr=11",
+    "URL_DIRECTA": "https://vd657.okcdn.ru/?expires=1798407738306&srcIp=20.25.10.67&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.8&type=3&sig=N_Hb2uwReu0&ct=0&urls=185.226.55.46&clientType=0&zs=43&id=9077719042798&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd536.okcdn.ru/?expires=1798375807952&srcIp=172.208.101.225&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.46&type=3&sig=AimFVydsB-0&ct=0&urls=178.237.23.8&clientType=0&zs=43&id=9077719042798&rjr=11"
+      "https://vd657.okcdn.ru/?expires=1798407738306&srcIp=20.25.10.67&pr=10&srcAg=CHROME&rjz=43&ms=178.237.23.8&type=3&sig=N_Hb2uwReu0&ct=0&urls=185.226.55.46&clientType=0&zs=43&id=9077719042798&rjr=8"
     ]
   },
   {
@@ -160,9 +160,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/10262625651438"
     ],
-    "URL_DIRECTA": "https://vd625.okcdn.ru/?expires=1798375810562&srcIp=172.208.101.225&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.11&type=3&sig=pzvdP0CqH1Q&ct=0&urls=178.237.23.8&clientType=0&zs=43&id=9156175203054&rjr=8",
+    "URL_DIRECTA": "https://ok6-5.vkuser.net/?expires=1798407740350&srcIp=20.25.10.67&pr=10&srcAg=CHROME&ms=95.142.206.132&type=3&sig=_FNOgXkfMeI&ct=0&urls=185.180.203.11%3B95.163.35.8&clientType=0&zs=43&id=9156175203054",
     "URLS_DIRECTAS": [
-      "https://vd625.okcdn.ru/?expires=1798375810562&srcIp=172.208.101.225&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.11&type=3&sig=pzvdP0CqH1Q&ct=0&urls=178.237.23.8&clientType=0&zs=43&id=9156175203054&rjr=8"
+      "https://ok6-5.vkuser.net/?expires=1798407740350&srcIp=20.25.10.67&pr=10&srcAg=CHROME&ms=95.142.206.132&type=3&sig=_FNOgXkfMeI&ct=0&urls=185.180.203.11%3B95.163.35.8&clientType=0&zs=43&id=9156175203054"
     ]
   }
 ]
