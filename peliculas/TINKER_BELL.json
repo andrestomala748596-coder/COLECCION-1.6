@@ -18,9 +18,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/5111228074601"
     ],
-    "URL_DIRECTA": "https://ok6-13.vkuser.net/?expires=1798901242171&srcIp=20.40.237.31&pr=10&srcAg=CHROME&ms=95.142.206.140&type=3&sig=3qMMrk3-dG0&ct=0&urls=178.237.23.72%3B176.112.172.18&clientType=0&zs=43&id=18637034883689&scl=5",
+    "URL_DIRECTA": "https://ok6-13.vkuser.net/?expires=1798932453792&srcIp=20.221.78.144&pr=10&srcAg=CHROME&ms=95.142.206.140&type=3&sig=6JlbstvY8ts&ct=0&urls=178.237.23.72%3B176.112.172.18&clientType=0&zs=43&id=18637034883689&scl=5",
     "URLS_DIRECTAS": [
-      "https://ok6-13.vkuser.net/?expires=1798901242171&srcIp=20.40.237.31&pr=10&srcAg=CHROME&ms=95.142.206.140&type=3&sig=3qMMrk3-dG0&ct=0&urls=178.237.23.72%3B176.112.172.18&clientType=0&zs=43&id=18637034883689&scl=5"
+      "https://ok6-13.vkuser.net/?expires=1798932453792&srcIp=20.221.78.144&pr=10&srcAg=CHROME&ms=95.142.206.140&type=3&sig=6JlbstvY8ts&ct=0&urls=178.237.23.72%3B176.112.172.18&clientType=0&zs=43&id=18637034883689&scl=5"
     ]
   },
   {
@@ -42,10 +42,8 @@
     "URLS_OKRU": [
       "https://ok.ru/video/5111154674281"
     ],
-    "URL_DIRECTA": "https://vd559.okcdn.ru/?expires=1798901244789&srcIp=20.40.237.31&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.93&type=3&sig=R7nO_0HpQt0&ct=0&urls=178.237.29.129&clientType=0&zs=43&id=4440642751081&rjr=8",
-    "URLS_DIRECTAS": [
-      "https://vd559.okcdn.ru/?expires=1798901244789&srcIp=20.40.237.31&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.93&type=3&sig=R7nO_0HpQt0&ct=0&urls=178.237.29.129&clientType=0&zs=43&id=4440642751081&rjr=8"
-    ]
+    "URL_DIRECTA": "",
+    "URLS_DIRECTAS": []
   },
   {
     "CATEGORIA": "TINKER_BELL",
@@ -66,9 +64,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/5110948760169"
     ],
-    "URL_DIRECTA": "https://vd691.okcdn.ru/?expires=1798901247208&srcIp=20.40.237.31&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.7&type=3&sig=IxyyWPRDIMI&ct=0&urls=185.226.55.32&clientType=0&zs=43&id=9437710060137&rjr=8",
+    "URL_DIRECTA": "https://vd691.okcdn.ru/?expires=1798932457834&srcIp=20.221.78.144&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.7&type=3&sig=xQV-n2JxXRY&ct=0&urls=185.226.55.32&clientType=0&zs=43&id=9437710060137&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd691.okcdn.ru/?expires=1798901247208&srcIp=20.40.237.31&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.7&type=3&sig=IxyyWPRDIMI&ct=0&urls=185.226.55.32&clientType=0&zs=43&id=9437710060137&rjr=8"
+      "https://vd691.okcdn.ru/?expires=1798932457834&srcIp=20.221.78.144&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.7&type=3&sig=xQV-n2JxXRY&ct=0&urls=185.226.55.32&clientType=0&zs=43&id=9437710060137&rjr=8"
     ]
   },
   {
@@ -90,9 +88,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/5110819523177"
     ],
-    "URL_DIRECTA": "https://vd305.okcdn.ru/?expires=1798901249511&srcIp=20.40.237.31&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.61&type=3&sig=MCLwBs5ob_M&ct=0&urls=95.163.35.1&clientType=0&zs=43&id=4440281975401&rjr=8",
+    "URL_DIRECTA": "https://vd305.okcdn.ru/?expires=1798932460105&srcIp=20.221.78.144&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.61&type=3&sig=fh-CHfCX1PM&ct=0&urls=95.163.35.1&clientType=0&zs=43&id=4440281975401&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd305.okcdn.ru/?expires=1798901249511&srcIp=20.40.237.31&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.61&type=3&sig=MCLwBs5ob_M&ct=0&urls=95.163.35.1&clientType=0&zs=43&id=4440281975401&rjr=8"
+      "https://vd305.okcdn.ru/?expires=1798932460105&srcIp=20.221.78.144&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.61&type=3&sig=fh-CHfCX1PM&ct=0&urls=95.163.35.1&clientType=0&zs=43&id=4440281975401&rjr=8"
     ]
   },
   {
@@ -114,9 +112,7 @@
     "URLS_OKRU": [
       "https://ok.ru/video/9758154361582"
     ],
-    "URL_DIRECTA": "https://ok6-10.vkuser.net/?expires=1798901733418&srcIp=20.40.237.31&pr=10&srcAg=CHROME&ms=95.142.206.137&type=3&sig=Yn8SKBXqTLw&ct=0&urls=95.163.35.116%3B178.237.23.53&clientType=0&zs=43&id=8415311825646",
-    "URLS_DIRECTAS": [
-      "https://ok6-10.vkuser.net/?expires=1798901733418&srcIp=20.40.237.31&pr=10&srcAg=CHROME&ms=95.142.206.137&type=3&sig=Yn8SKBXqTLw&ct=0&urls=95.163.35.116%3B178.237.23.53&clientType=0&zs=43&id=8415311825646"
-    ]
+    "URL_DIRECTA": "",
+    "URLS_DIRECTAS": []
   }
 ]
